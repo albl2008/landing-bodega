@@ -877,7 +877,16 @@ footer {
     display: block;
   }
 
-  .two-col-grid {
+  .hero {
+    background-position: top center;
+  }
+
+  .page-hero {
+    background-position: top center;
+  }
+
+  .two-col-grid,
+  .two-col-grid2 {
     grid-template-columns: 1fr;
   }
 
@@ -887,6 +896,7 @@ footer {
 
   .content-image img {
     height: 350px;
+    object-position: top center;
   }
 
   .contact-section {
@@ -901,6 +911,13 @@ footer {
 @media (max-width: 600px) {
   .hero {
     min-height: 500px;
+    background-position: top center;
+  }
+
+  .page-hero {
+    height: 50vh;
+    min-height: 300px;
+    background-position: top center;
   }
 
   .section {
@@ -913,6 +930,13 @@ footer {
 
   .wine-card img {
     height: 280px;
+  }
+
+  .content-image img {
+    height: auto;
+    min-height: 250px;
+    max-height: 400px;
+    object-position: top center;
   }
 
   .form-row {
