@@ -157,6 +157,39 @@ const translations = {
   // Wine pages common
   'ficha-tecnica': { es: 'Ficha técnica', en: 'Technical sheet' },
   'ver-ficha': { es: 'Ver ficha técnica', en: 'View technical sheet' },
+  'ficha-tecnica-pdf': { es: 'Ficha Técnica (PDF)', en: 'Technical Sheet (PDF)' },
+  'btn-comprar': { es: 'Comprar', en: 'Buy Now' },
+
+  // Familia Blanco page
+  'fb-hero-subtitle': { es: 'Línea ícono de la bodega', en: 'The winery\'s iconic line' },
+  'fb-premium-title': { es: 'Nuestra Línea Premium', en: 'Our Premium Line' },
+  'fb-premium-text': { es: 'Línea ícono de la bodega y lleva el nombre de la familia. El primer vintage que lanzó la marca fue el 2013, conmemorando la inauguración de la bodega.', en: 'The winery\'s iconic line bearing the family name. The first vintage released was 2013, commemorating the winery\'s inauguration.' },
+
+  // Mairena page
+  'mairena-hero-subtitle': { es: 'Elegancia y carácter en cada copa', en: 'Elegance and character in every glass' },
+  'mairena-reserva-title': { es: 'Reserva', en: 'Reserve' },
+  'mairena-reserva-text': { es: '3 Tintos tranquilos desarrollados para paladares exigentes y que gustan de vinos con estructura, cuerpo y complejidad. Crianza de 12 meses en roble francés con mínimo un año de guarda en botella.', en: '3 Still red wines developed for demanding palates who enjoy wines with structure, body and complexity. 12 months aging in French oak with minimum one year bottle aging.' },
+  'mairena-desafio-title': { es: 'Desafío', en: 'Challenge' },
+  'mairena-desafio-text': { es: 'Vinos que son en sí mismos un desafío para el winemaker en su proceso de cosecha y elaboración. Vinos experimentales que representan desafíos enológicos.', en: 'Wines that are themselves a challenge for the winemaker in their harvest and production process. Experimental wines representing winemaking challenges.' },
+  'mairena-metodo': { es: 'Método Champenoise', en: 'Champenoise Method' },
+  'mairena-tinto': { es: 'Tinto Natural', en: 'Natural Red' },
+  'mairena-cosecha': { es: 'Cosecha temprana', en: 'Early harvest' },
+  'mairena-crianza': { es: 'Con crianza en roble', en: 'Oak aged' },
+  'mairena-ocasion-title': { es: 'Ocasión', en: 'Occasion' },
+  'mairena-ocasion-text': { es: 'Tintos y blancos accesibles para celebraciones y reuniones. Los tintos tienen 6 meses de crianza en roble francés; los blancos enfatizan frescura y equilibrio.', en: 'Accessible reds and whites for celebrations and gatherings. Reds have 6 months aging in French oak; whites emphasize freshness and balance.' },
+
+  // Just Please page
+  'jp-hero-subtitle': { es: 'Una primera aproximación a los vinos argentinos', en: 'A first approach to Argentine wines' },
+  'jp-disfrutar-title': { es: 'Vinos para Disfrutar', en: 'Wines to Enjoy' },
+  'jp-disfrutar-text': { es: 'Línea de vinos desarrollada para el mercado internacional, y para todos aquellos consumidores que se inician en el mundo del vino o para los experimentados que solo quieren tomar un malbec, un blanco o un rosado que sea agradable y muy bebible.', en: 'Wine line developed for the international market, and for all consumers who are starting in the wine world or for the experienced who just want a pleasant and very drinkable malbec, white or rosé.' },
+
+  // Pampa del Sebo page
+  'pampa-hero-subtitle': { es: 'Tradición e historia argentina', en: 'Argentine tradition and history' },
+  'pampa-historia-title': { es: 'Historia del Nombre', en: 'History of the Name' },
+  'pampa-historia-text1': { es: 'Pampa del Sebo es una franja que se encuentra en el límite de Luján de Cuyo y Valle de Uco, donde antiguamente se ubicaba el sendero que conectaba estos dos pueblos.', en: 'Pampa del Sebo is a strip located at the border of Luján de Cuyo and Valle de Uco, where the trail connecting these two towns was once located.' },
+  'pampa-historia-text2': { es: 'Era un punto estratégico donde las carretas quedaban atascadas después de las lluvias, siendo frecuentemente asaltadas. Este lugar fue crucial para el control de la columna del General San Martín durante la Campaña Libertadora de América del Sur.', en: 'It was a strategic point where carts got stuck after rains, being frequently raided. This place was crucial for controlling General San Martín\'s column during the Liberation Campaign of South America.' },
+  'pampa-malbec-title': { es: 'Nuestros Malbec', en: 'Our Malbec' },
+  'pampa-malbec-subtitle': { es: 'Tres expresiones de nuestra uva insignia', en: 'Three expressions of our flagship grape' },
 };
 
 // Current language
