@@ -38,7 +38,7 @@ const translations = {
   'footer-contacto': { es: 'Contacto', en: 'Contact' },
   'footer-turismo': { es: 'Turismo', en: 'Tourism' },
   'footer-seguinos': { es: 'Seguinos', en: 'Follow Us' },
-  'footer-copyright': { es: '© 2024 Familia Blanco Wines. Todos los derechos reservados.', en: '© 2024 Familia Blanco Wines. All rights reserved.' },
+  'footer-copyright': { es: '© 2027 Familia Blanco Wines. Todos los derechos reservados.', en: '© 2027 Familia Blanco Wines. All rights reserved.' },
 
   // Nosotros page
   'nosotros-hero-title': { es: 'Nosotros', en: 'About Us' },
@@ -112,6 +112,12 @@ const translations = {
   'turismo-incluye': { es: 'Incluye:', en: 'Includes:' },
   'turismo-horarios': { es: 'Horarios:', en: 'Schedule:' },
   'turismo-bebida': { es: 'Bebida:', en: 'Drink:' },
+  'turismo-gastronomia': { es: 'Gastronomía:', en: 'Food:' },
+  'turismo-destacado': { es: 'Destacado:', en: 'Highlight:' },
+  'turismo-bebidas': { es: 'Bebidas:', en: 'Drinks:' },
+  'turismo-juegos': { es: 'Juegos:', en: 'Games:' },
+  'turismo-para-ninos': { es: 'Para niños:', en: 'For children:' },
+  'turismo-para-adultos': { es: 'Para adultos:', en: 'For adults:' },
   'turismo-reservar': { es: 'Reservar', en: 'Book Now' },
   'turismo-owner-duracion': { es: '2 horas', en: '2 hours' },
   'turismo-owner-vinos': { es: '5 etiquetas incluyendo Ediciones Especiales y vinos de la Biblioteca Familiar', en: '5 labels including Special Editions and Family Library wines' },
@@ -129,14 +135,38 @@ const translations = {
   'turismo-destacados-horarios': { es: 'Lun-Vie 9:30 | 11:30 | 15:00 / Sáb 9:30 | 11:30', en: 'Mon-Fri 9:30 | 11:30 | 15:00 / Sat 9:30 | 11:30' },
   'turismo-destacados-vinos': { es: '5 etiquetas seleccionadas', en: '5 selected labels' },
   'turismo-destacados-incluye': { es: 'Quesos, frutos secos, postres', en: 'Cheeses, nuts, desserts' },
-  'turismo-sincat-title': { es: 'Visita Sin Degustación', en: 'Visit Without Tasting' },
-  'turismo-sincat-desc': { es: 'Recorrido por el viñedo, calicata y bodega sin degustación de vinos.', en: 'Tour of the vineyard, soil pit and winery without wine tasting.' },
-  'turismo-sincat-duracion': { es: '1.5 horas', en: '1.5 hours' },
-  'turismo-sincat-horarios': { es: 'Lun-Vie 9:30 | 11:30 | 15:00 / Sáb 9:30 | 11:30', en: 'Mon-Fri 9:30 | 11:30 | 15:00 / Sat 9:30 | 11:30' },
-  'turismo-sincat-bebida': { es: '1 bebida sin alcohol', en: '1 non-alcoholic drink' },
-  'turismo-sincat-incluye': { es: 'Quesos, frutos secos, postres', en: 'Cheeses, nuts, desserts' },
-  'turismo-cta-title': { es: 'Reservá tu visita', en: 'Book your visit' },
-  'turismo-cta-text': { es: 'Contactanos para coordinar tu experiencia en nuestra bodega.', en: 'Contact us to coordinate your experience at our winery.' },
+  'turismo-sinestesia-badge': { es: 'Experiencia inmersiva', en: 'Immersive experience' },
+  'turismo-sinestesia-title': { es: 'Sinestesia', en: 'Synesthesia' },
+  'turismo-sinestesia-desc': { es: 'Una experiencia de vanguardia basada en la neurociencia que desafía los sentidos, desde el suelo aluvional hasta una degustación maridada transformadora.', en: 'A cutting-edge neuroscience-based experience that challenges the senses, from alluvial soil to a transformative paired tasting.' },
+  'turismo-sinestesia-incluye': { es: '6 vinos: copa de bienvenida, vino de barrica y vinos de biblioteca', en: '6 wines: a welcome glass, barrel wine and library wines' },
+  'turismo-sinestesia-gastronomia': { es: 'Bocado de bienvenida y 4 pasos inspirados en las estaciones', en: 'Welcome bite and 4 courses inspired by the seasons' },
+  'turismo-sinestesia-destacado': { es: 'Experiencia sonora inmersiva en audio 8D', en: 'Immersive 8D audio experience' },
+  'turismo-sinestesia-duracion': { es: '2 horas', en: '2 hours' },
+  'turismo-sinestesia-horarios': { es: 'Consultar disponibilidad · cupos limitados', en: 'Availability upon request · limited spaces' },
+  'turismo-jugando-badge': { es: 'El vino de forma lúdica', en: 'Wine, playfully' },
+  'turismo-jugando-title': { es: 'Jugando con los Blanco', en: 'Playing with the Blancos' },
+  'turismo-jugando-desc': { es: 'Un tour para descubrir la vitivinicultura de forma lúdica, divertida y descontracturada, acompañado de tragos y comida.', en: 'A fun, relaxed tour to discover winemaking through games, drinks and food.' },
+  'turismo-jugando-bebidas': { es: 'Tragos de autor BonardaBerry y FruBrut, y vinos Just Please', en: 'BonardaBerry and FruBrut signature cocktails, plus Just Please wines' },
+  'turismo-jugando-gastronomia': { es: 'Mini choripán, empanada, picada, fiambre y trufas de chocolate', en: 'Mini choripán, empanada, cheese and cold-cut platter, and chocolate truffles' },
+  'turismo-jugando-juegos': { es: 'Los ocho pasos, Vinorama y Los clásicos de siempre', en: 'The eight steps, Vinorama and timeless classics' },
+  'turismo-jugando-horarios': { es: 'Viernes y sábados, 17:30 h', en: 'Fridays and Saturdays, 5:30 pm' },
+  'turismo-jugando-grupo': { es: 'Actividad grupal · mínimo 6 personas · solo mayores de 18 años', en: 'Group activity · minimum 6 guests · adults only' },
+  'turismo-mini-badge': { es: 'Para descubrir en familia', en: 'Discover as a family' },
+  'turismo-mini-title': { es: 'Mini Exploradores', en: 'Mini Explorers' },
+  'turismo-mini-desc': { es: 'Una visita pensada para explorar la naturaleza y el vino en familia, con actividades adaptadas para cada grupo y edad.', en: 'A visit designed to explore nature and wine as a family, with activities adapted to each group and age.' },
+  'turismo-mini-ninos': { es: 'Búsqueda de tesoros, juego sensorial, arte y visita guiada', en: 'Treasure hunt, sensory game, art and guided visit' },
+  'turismo-mini-adultos': { es: 'Visita y degustación de 5 vinos, aceite de oliva y gastronomía', en: 'Visit and tasting of 5 wines, olive oil and food pairings' },
+  'turismo-mini-horarios': { es: 'Lunes a viernes, 14:00 h · sábados, 11:30 h', en: 'Monday to Friday, 2 pm · Saturdays, 11:30 am' },
+  'turismo-mini-grupo': { es: 'Actividad grupal · mínimo 6 niños', en: 'Group activity · minimum 6 children' },
+  'turismo-blending-title': { es: 'Blending Game', en: 'Blending Game' },
+  'turismo-blending-desc': { es: 'Una actividad lúdica para degustar componentes, crear tu propio blend, diseñar su etiqueta y llevarte la botella creada.', en: 'A fun activity to taste components, create your own blend, design its label and take home the bottle you created.' },
+  'turismo-blending-incluye': { es: 'Vino de bienvenida, 3 vinos reserva, ficha de degustación, etiqueta, botella y elementos de laboratorio', en: 'Welcome wine, 3 reserve wines, tasting sheet, label, bottle and laboratory materials' },
+  'turismo-blending-gastronomia': { es: 'Quesos, charcuterie, frutos secos y petit four', en: 'Cheeses, charcuterie, nuts and petit fours' },
+  'turismo-blending-duracion': { es: '2 horas', en: '2 hours' },
+  'turismo-blending-horarios': { es: 'Lunes a sábados: 9:30, 11:30 y 14:00 h', en: 'Monday to Saturday: 9:30 am, 11:30 am and 2 pm' },
+  'turismo-blending-grupo': { es: 'Actividad grupal · mínimo 6 personas', en: 'Group activity · minimum 6 guests' },
+  'turismo-cta-title': { es: 'Reservá tu experiencia', en: 'Book your experience' },
+  'turismo-cta-text': { es: 'Escribinos para consultar disponibilidad, promociones y coordinar tu visita.', en: 'Contact us to check availability, promotions and arrange your visit.' },
   'turismo-cta-btn': { es: 'Contactar por WhatsApp', en: 'Contact via WhatsApp' },
 
   // Contacto page
@@ -192,6 +222,34 @@ const translations = {
   'pampa-malbec-subtitle': { es: 'Tres expresiones de nuestra uva insignia', en: 'Three expressions of our flagship grape' },
 };
 
+const portugueseTranslations = {
+  'nav-home': 'Início', 'nav-nosotros': 'Sobre nós', 'nav-bodega': 'Vinícola', 'nav-vinedos': 'Vinhedos', 'nav-vinos': 'Vinhos', 'nav-turismo': 'Turismo', 'nav-tienda': 'Loja online', 'nav-contacto': 'Contato',
+  'hero-subtitle': 'Desde 1989', 'hero-title': 'Paixão pela terra e pelo vinho', 'hero-value-1': 'Inovação e tradição.', 'hero-value-2': 'Esforço e dedicação.', 'hero-value-3': 'Paciência e qualidade.',
+  'wines-title': 'Nossos vinhos', 'wines-subtitle': 'Conheça nossa seleção de vinhos premium', 'wine-fb-desc': 'Nossa linha premium', 'wine-mairena-desc': 'Elegância e personalidade', 'wine-jp-desc': 'Casual e moderno', 'wine-pampa-desc': 'Tradição argentina',
+  'about-title': 'Conheça-nos', 'about-text-1': 'Somos uma vinícola familiar localizada em Alto Agrelo, Luján de Cuyo, no coração da região vitivinícola de Mendoza, Argentina. Desde 1989, cultivamos nossas vinhas com paixão e dedicação, combinando tradição e inovação para criar vinhos de excelência.', 'about-text-2': 'Nossa filosofia baseia-se no respeito pela terra e no trabalho artesanal, buscando expressar em cada garrafa o terroir único da nossa região.', 'about-btn': 'Conheça nossa história',
+  'tourism-title': 'Turismo', 'tourism-text': 'Viva uma experiência única em nossa vinícola. Convidamos você a visitar nossos vinhedos, conhecer o processo de elaboração e degustar nossos vinhos.', 'tourism-hours-title': 'Horários de visita', 'tourism-hours-1': 'Segunda a sexta: 9:30 | 11:30 | 15:00', 'tourism-hours-2': 'Sábados: 9:30 | 11:30', 'tourism-btn': 'Reservar visita',
+  'footer-ubicacion': 'Localização', 'footer-contacto': 'Contato', 'footer-turismo': 'Turismo', 'footer-seguinos': 'Siga-nos', 'footer-copyright': '© 2027 Familia Blanco Wines. Todos os direitos reservados.',
+  'nosotros-hero-title': 'Sobre nós', 'nosotros-hero-subtitle': 'Três gerações de paixão pela terra e pelo vinho', 'nosotros-historia-title': 'Nossa história', 'nosotros-historia-text1': 'Com a tradição enraizada em três gerações de agricultores espanhóis e a visão de contribuir para uma vitivinicultura inovadora, nós, Mónica e Gabriel, começamos nos anos 80 o maravilhoso caminho do trabalho com a terra.', 'nosotros-historia-text2': 'Em 2005, junto com nossos cinco filhos — Ivana, Rocío, Lucía, Gabriel e Álvaro — fundamos a Bodega Familia Blanco, dedicada à produção meticulosa e ao controle de qualidade em cada etapa do processo.', 'nosotros-valores-title': 'Nossos valores', 'nosotros-valores-subtitle': 'Os princípios que guiam nosso trabalho todos os dias', 'nosotros-proposito-title': 'Nosso propósito', 'nosotros-proposito-text': 'Compartilhar com o mundo a forma honesta e consciente com que trabalhamos, oferecendo experiências únicas por meio de produtos singulares e inovadores.', 'nosotros-equipo-title': 'Nossa equipe', 'nosotros-equipo-subtitle': 'As pessoas por trás de cada garrafa',
+  'team-gabriel-role': 'Fundador, Diretor-Geral das Fazendas', 'team-monica-role': 'Fundadora, Diretora-Geral da Vinícola', 'team-rocio-role': 'Marketing e Finanças', 'team-gabriel-l-role': 'Produção e Comércio Internacional',
+  'value-tradicion': 'Tradição', 'value-compromiso': 'Compromisso', 'value-dedicacion': 'Dedicação', 'value-trabajo': 'Trabalho em equipe', 'value-trayectoria': 'Trajetória', 'value-honestidad': 'Honestidade', 'value-transparencia': 'Transparência', 'value-responsabilidad': 'Responsabilidade', 'value-etica': 'Ética', 'value-medioambiente': 'Respeito ao meio ambiente',
+  'bodega-hero-title': 'A vinícola', 'bodega-hero-subtitle': 'Onde a tradição encontra a inovação', 'bodega-nuestra-title': 'Nossa vinícola', 'bodega-nuestra-text1': 'Nossa vinícola está localizada na Finca Don Gabriel, na região de Los Cerrillos–Alto Agrelo, em Luján de Cuyo. Inaugurada em 2013, possui capacidade de produção de 262.000 litros por ano.', 'bodega-nuestra-text2': 'Utilizamos diversos recipientes de vinificação, incluindo barricas de carvalho francês de primeira qualidade, que nos permitem desenvolver vinhos de grande complexidade e elegância.', 'bodega-espumantes-title': 'Sala de espumantes', 'bodega-espumantes-text1': 'Contamos com uma sala especialmente projetada para a elaboração de espumantes pelo método tradicional (champenoise).', 'bodega-espumantes-text2': 'Neste espaço único, as garrafas repousam por anos aguardando o momento ideal da degola, desenvolvendo as bolhas finas e os aromas complexos que caracterizam nossos espumantes premium.', 'bodega-espumantes-btn': 'Conheça nossos espumantes', 'bodega-capacidad-title': 'Capacidade de produção', 'bodega-capacidad-subtitle': '262.000 litros anuais de vinhos de alta qualidade', 'bodega-tanques-title': 'Tanques de aço', 'bodega-tanques-text': 'Fermentação controlada para preservar o frescor e os aromas varietais de cada uva.', 'bodega-barricas-title': 'Barricas de carvalho', 'bodega-barricas-text': 'Carvalho francês de primeira qualidade para o envelhecimento de nossos vinhos reserva e grande reserva.', 'bodega-cava-title': 'Adega de guarda', 'bodega-cava-text': 'Condições ideais de temperatura e umidade para o envelhecimento em garrafa.',
+  'vinedos-title': 'Nossos vinhedos', 'vinedos-quote': '"Cave a terra e encontrará um tesouro... Só que deve cavar com a fé de um lavrador" Kahlil Gibran', 'vinedos-intro-title': 'Três fazendas em Alto Agrelo', 'vinedos-intro-text': 'Possuímos 389 hectares no total, dos quais 65 são cultivados com vinhedos. Também produzimos alho, tomate, cebola, abóbora, pimentões e sementes.', 'terroir-title': 'Alto Agrelo', 'terroir-text-1': 'Nossas fazendas ficam em Alto Agrelo, uma das regiões vitivinícolas mais prestigiadas de Mendoza, localizada a aproximadamente 1.000 metros acima do nível do mar.', 'terroir-text-2': 'Essa altitude, combinada com solos aluviais e clima seco com grande amplitude térmica, cria as condições ideais para o cultivo de uvas de alta qualidade, especialmente Malbec.', 'terroir-altitud': 'Altitude: ~1.000 m acima do nível do mar', 'terroir-clima': 'Clima: Continental seco', 'terroir-precipitaciones': 'Precipitação: 200 mm anuais', 'terroir-riego': 'Irrigação: Sistema de gotejamento com água do degelo',
+  'turismo-hero-title': 'Experiências', 'turismo-hero-subtitle': 'Descubra o verdadeiro mundo do vinho', 'turismo-intro-title': 'Viva uma experiência única', 'turismo-intro-text': 'Convidamos você a explorar nossos vinhedos, conhecer o processo de elaboração e degustar nossos vinhos em um ambiente personalizado e acolhedor.', 'turismo-duracion': 'Duração:', 'turismo-vinos': 'Vinhos:', 'turismo-grupo': 'Grupo:', 'turismo-incluye': 'Inclui:', 'turismo-horarios': 'Horários:', 'turismo-bebida': 'Bebida:', 'turismo-gastronomia': 'Gastronomia:', 'turismo-destacado': 'Destaque:', 'turismo-bebidas': 'Bebidas:', 'turismo-juegos': 'Jogos:', 'turismo-para-ninos': 'Para crianças:', 'turismo-para-adultos': 'Para adultos:', 'turismo-reservar': 'Reservar',
+  'turismo-sinestesia-badge': 'Experiência imersiva', 'turismo-sinestesia-title': 'Sinestesia', 'turismo-sinestesia-desc': 'Uma experiência de vanguarda baseada na neurociência que desafia os sentidos, desde o solo aluvial até uma degustação harmonizada transformadora.', 'turismo-sinestesia-incluye': '6 vinhos: taça de boas-vindas, vinho de barrica e vinhos da biblioteca', 'turismo-sinestesia-gastronomia': 'Petisco de boas-vindas e 4 etapas inspiradas nas estações', 'turismo-sinestesia-destacado': 'Experiência sonora imersiva em áudio 8D', 'turismo-sinestesia-duracion': '2 horas', 'turismo-sinestesia-horarios': 'Consulte disponibilidade · vagas limitadas',
+  'turismo-jugando-badge': 'O vinho de forma lúdica', 'turismo-jugando-title': 'Brincando com os Blanco', 'turismo-jugando-desc': 'Um passeio para descobrir a vitivinicultura de forma lúdica, divertida e descontraída, acompanhado de drinques e comida.', 'turismo-jugando-bebidas': 'Drinques autorais BonardaBerry e FruBrut, e vinhos Just Please', 'turismo-jugando-gastronomia': 'Mini choripán, empanada, tábua de frios e trufas de chocolate', 'turismo-jugando-juegos': 'Os oito passos, Vinorama e os clássicos de sempre', 'turismo-jugando-horarios': 'Sextas e sábados, 17:30', 'turismo-jugando-grupo': 'Atividade em grupo · mínimo de 6 pessoas · somente maiores de 18 anos',
+  'turismo-mini-badge': 'Para descobrir em família', 'turismo-mini-title': 'Mini Exploradores', 'turismo-mini-desc': 'Uma visita pensada para explorar a natureza e o vinho em família, com atividades adaptadas a cada grupo e idade.', 'turismo-mini-ninos': 'Caça ao tesouro, jogo sensorial, arte e visita guiada', 'turismo-mini-adultos': 'Visita e degustação de 5 vinhos, azeite de oliva e gastronomia', 'turismo-mini-horarios': 'Segunda a sexta, 14:00 · sábados, 11:30', 'turismo-mini-grupo': 'Atividade em grupo · mínimo de 6 crianças',
+  'turismo-blending-title': 'Blending Game', 'turismo-blending-desc': 'Uma atividade lúdica para degustar componentes, criar seu próprio blend, desenhar o rótulo e levar a garrafa criada.', 'turismo-blending-incluye': 'Vinho de boas-vindas, 3 vinhos reserva, ficha de degustação, rótulo, garrafa e materiais de laboratório', 'turismo-blending-gastronomia': 'Queijos, charcutaria, frutas secas e petit four', 'turismo-blending-duracion': '2 horas', 'turismo-blending-horarios': 'Segunda a sábado: 9:30, 11:30 e 14:00', 'turismo-blending-grupo': 'Atividade em grupo · mínimo de 6 pessoas',
+  'turismo-owner-title': 'Owner Session', 'turismo-owner-desc': 'Visita guiada pelos proprietários, com uma conversa descontraída sobre os vinhos, a vinícola e a herança familiar.', 'turismo-owner-duracion': '2 horas', 'turismo-owner-vinos': '5 rótulos, incluindo edições especiais e vinhos da Biblioteca da Família', 'turismo-owner-grupo': 'Mínimo de 4 pessoas', 'turismo-owner-incluye': 'Queijos, charcutaria, frutas secas e petit fours',
+  'turismo-bonarda-title': 'Bonarda 360°', 'turismo-bonarda-desc': 'Degustação comparativa da uva Bonarda em cinco estilos diferentes de produção.', 'turismo-bonarda-duracion': '1,5 hora', 'turismo-bonarda-horarios': 'Segunda a sexta 9:30 | 11:30 | 15:00', 'turismo-bonarda-vinos': '5 variações de Bonarda', 'turismo-bonarda-incluye': 'Queijos, charcutaria, frutas secas e petit fours',
+  'turismo-destacados-title': 'Os Destaques', 'turismo-destacados-desc': 'Visita ao vinhedo e à calicata, concluindo com harmonizações de vinho e comida que envolvem todos os sentidos.', 'turismo-destacados-duracion': '1,5 hora', 'turismo-destacados-horarios': 'Segunda a sexta 9:30 | 11:30 | 15:00 / sábado 9:30 | 11:30', 'turismo-destacados-vinos': '5 rótulos selecionados', 'turismo-destacados-incluye': 'Queijos, frutas secas e sobremesas', 'turismo-cta-title': 'Reserve sua experiência', 'turismo-cta-text': 'Escreva para consultar disponibilidade, promoções e organizar sua visita.', 'turismo-cta-btn': 'Falar pelo WhatsApp',
+  'contacto-title': 'Contato', 'contacto-subtitle': 'Estamos aqui para ajudar', 'contacto-hero-title': 'Contato', 'contacto-hero-subtitle': 'Estamos aqui para ajudar', 'contacto-form-title': 'Envie uma mensagem', 'contacto-form-text': 'Preencha o formulário e entraremos em contato em breve.', 'form-nombre': 'Nome', 'form-apellido': 'Sobrenome', 'form-email': 'E-mail', 'form-telefono': 'Telefone', 'form-celular': 'Celular', 'form-asunto': 'Assunto', 'form-mensaje': 'Mensagem', 'form-enviar': 'Enviar mensagem', 'contacto-info-title': 'Informações de contato', 'contacto-direccion': 'Endereço', 'contacto-ubicacion': 'Localização', 'contacto-consultas': 'Consultas e reservas', 'contacto-redes': 'Redes sociais', 'contacto-horarios': 'Horários',
+  'ficha-tecnica': 'Ficha técnica', 'ver-ficha': 'Ver ficha técnica', 'ficha-tecnica-pdf': 'Ficha técnica (PDF)', 'btn-comprar': 'Comprar',
+  'fb-hero-subtitle': 'Linha ícone da vinícola', 'fb-premium-title': 'Nossa linha premium', 'fb-premium-text': 'Linha ícone da vinícola que leva o nome da família. A primeira safra lançada foi a de 2013, em comemoração à inauguração da vinícola.',
+  'mairena-hero-subtitle': 'Elegância e personalidade em cada taça', 'mairena-reserva-title': 'Reserva', 'mairena-reserva-text': '3 tintos tranquilos desenvolvidos para paladares exigentes que apreciam vinhos com estrutura, corpo e complexidade. Estágio de 12 meses em carvalho francês e mínimo de um ano de guarda em garrafa.', 'mairena-desafio-title': 'Desafio', 'mairena-desafio-text': 'Vinhos que são, em si mesmos, um desafio para o enólogo no processo de colheita e elaboração. Vinhos experimentais que representam desafios enológicos.', 'mairena-metodo': 'Método Champenoise', 'mairena-tinto': 'Tinto natural', 'mairena-cosecha': 'Colheita precoce', 'mairena-crianza': 'Com estágio em carvalho', 'mairena-ocasion-title': 'Ocasião', 'mairena-ocasion-text': 'Tintos e brancos acessíveis para celebrações e encontros. Os tintos têm 6 meses de estágio em carvalho francês; os brancos priorizam frescor e equilíbrio.',
+  'jp-hero-subtitle': 'Uma primeira aproximação aos vinhos argentinos', 'jp-disfrutar-title': 'Vinhos para apreciar', 'jp-disfrutar-text': 'Linha de vinhos desenvolvida para o mercado internacional e para consumidores que estão começando no mundo do vinho, ou experientes que querem um malbec, branco ou rosé agradável e muito fácil de beber.',
+  'pampa-hero-subtitle': 'Tradição e história argentina', 'pampa-historia-title': 'História do nome', 'pampa-historia-text1': 'Pampa del Sebo é uma faixa localizada no limite entre Luján de Cuyo e o Vale do Uco, onde antigamente ficava o caminho que conectava esses dois povoados.', 'pampa-historia-text2': 'Era um ponto estratégico onde as carroças ficavam atoladas após as chuvas e eram frequentemente assaltadas. Esse local foi crucial para o controle da coluna do General San Martín durante a Campanha Libertadora da América do Sul.', 'pampa-malbec-title': 'Nossos Malbecs', 'pampa-malbec-subtitle': 'Três expressões da nossa uva emblemática'
+};
+
 // Current language
 let currentLang = localStorage.getItem('lang') || 'es';
 
@@ -199,8 +257,12 @@ let currentLang = localStorage.getItem('lang') || 'es';
 function applyTranslations() {
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
-    if (translations[key] && translations[key][currentLang]) {
-      el.textContent = translations[key][currentLang];
+    const translation = currentLang === 'pt'
+      ? portugueseTranslations[key]
+      : translations[key]?.[currentLang];
+
+    if (translation) {
+      el.textContent = translation;
     }
   });
 
