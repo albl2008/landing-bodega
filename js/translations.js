@@ -42,6 +42,7 @@ const translations = {
   // Homepage
   'hero-subtitle': { es: 'Desde 1989', en: 'Since 1989' },
   'hero-title': { es: 'Pasión por la tierra y el vino', en: 'Passion for the land and wine' },
+  'hero-title-2': { es: 'Tradición e innovación', en: 'Where tradition meets innovation' },
   'hero-value-1': { es: 'Innovación y Tradición.', en: 'Innovation and Tradition.' },
   'hero-value-2': { es: 'Esfuerzo y Dedicación.', en: 'Effort and Dedication.' },
   'hero-value-3': { es: 'Paciencia y Calidad.', en: 'Patience and Quality.' },
@@ -288,7 +289,7 @@ const portugueseTranslations = {
   'menu': 'Menu', 'close-menu': 'Fechar menu', 'next-line': 'Próxima coleção',
   'prev': 'Anterior', 'next': 'Próxima',
   'nav-home': 'Início', 'nav-nosotros': 'Sobre nós', 'nav-bodega': 'Vinícola', 'nav-vinedos': 'Vinhedos', 'nav-vinos': 'Vinhos', 'nav-turismo': 'Turismo', 'nav-tienda': 'Loja online', 'nav-contacto': 'Contato',
-  'hero-subtitle': 'Desde 1989', 'hero-title': 'Paixão pela terra e pelo vinho', 'hero-value-1': 'Inovação e tradição.', 'hero-value-2': 'Esforço e dedicação.', 'hero-value-3': 'Paciência e qualidade.',
+  'hero-subtitle': 'Desde 1989', 'hero-title': 'Paixão pela terra e pelo vinho', 'hero-title-2': 'Onde a tradição encontra a inovação', 'hero-value-1': 'Inovação e tradição.', 'hero-value-2': 'Esforço e dedicação.', 'hero-value-3': 'Paciência e qualidade.',
   'wines-title': 'Nossos vinhos', 'wines-subtitle': 'Conheça nossa seleção de vinhos premium', 'wine-fb-desc': 'Nossa linha premium', 'wine-mairena-desc': 'Elegância e personalidade', 'wine-jp-desc': 'Casual e moderno', 'wine-pampa-desc': 'Tradição argentina',
   'about-title': 'Conheça-nos', 'about-text-1': 'Somos uma vinícola familiar localizada em Alto Agrelo, Luján de Cuyo, no coração da região vitivinícola de Mendoza, Argentina. Desde 1989, cultivamos nossas vinhas com paixão e dedicação, combinando tradição e inovação para criar vinhos de excelência.', 'about-text-2': 'Nossa filosofia baseia-se no respeito pela terra e no trabalho artesanal, buscando expressar em cada garrafa o terroir único da nossa região.', 'about-btn': 'Conheça nossa história',
   'tourism-title': 'Turismo', 'tourism-text': 'Viva uma experiência única em nossa vinícola. Convidamos você a visitar nossos vinhedos, conhecer o processo de elaboração e degustar nossos vinhos.', 'tourism-hours-title': 'Horários de visita', 'tourism-hours-1': 'Segunda a sexta: 9:30 | 11:30 | 15:00', 'tourism-hours-2': 'Sábados: 9:30 | 11:30', 'tourism-btn': 'Reservar visita',

@@ -10,14 +10,14 @@ menu.addEventListener('click', event => {
   if (language || event.target.closest('a')) menu.close();
 });
 
-function gallery(items, controls, links = []) {
+function gallery(items, controls, ...groups) {
   let current = 0;
   const output = controls.querySelector('output');
   const number = value => String(value).padStart(2, '0');
   function show(index) {
     current = (index + items.length) % items.length;
     items.forEach((item, i) => item.hidden = i !== current);
-    links.forEach((link, i) => link.hidden = i !== current);
+    groups.forEach(group => group.forEach((el, i) => el.hidden = i !== current));
     output.textContent = number(current + 1) + ' / ' + number(items.length);
   }
   controls.querySelectorAll('button:not(.pause)').forEach((button, i) => {
@@ -31,7 +31,8 @@ function gallery(items, controls, links = []) {
 const hero = document.querySelector('.hero');
 if (hero) {
   const advance = gallery(hero.querySelectorAll('.landscape img'),
-    hero.querySelector('.gallery-controls'), hero.querySelectorAll('.discover'));
+    hero.querySelector('.gallery-controls'), hero.querySelectorAll('.discover'),
+    hero.querySelectorAll('h1 > span'));
   const pause = hero.querySelector('.pause');
   const output = hero.querySelector('output');
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
