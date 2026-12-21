@@ -16,88 +16,91 @@
 </head>
 <body>
   <!-- Header -->
-  <header>
-    <div class="header-content">
-      <a href="index.html" class="logo">
-        <img src="images/logo.png" alt="Familia Blanco Wines">
-      </a>
-      <nav class="nav-desktop">
-        <a href="index.html" class="active" data-i18n="nav-home">Home</a>
+  <header id="inicio">
+    <button class="open-menu" aria-haspopup="dialog" aria-controls="menu"><span data-i18n="menu">Menú</span></button>
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Familia Blanco Wines"></a>
+    <a class="visit" href="turismo.html#experiencias" data-i18n="turismo-reservar">Reservar</a>
+    <div class="lang-switcher quick-lang">
+      <button data-lang="es" lang="es" aria-label="Español">ES</button>
+      <button data-lang="en" lang="en" aria-label="English">EN</button>
+      <button data-lang="pt" lang="pt" aria-label="Português">PT</button>
+    </div>
+  </header>
+  <dialog id="menu" aria-labelledby="menu-label">
+    <form method="dialog"><button autofocus id="menu-label" data-i18n="close-menu">Cerrar menú</button></form>
+    <nav>
+        <a href="index.html" aria-current="page" class="active" data-i18n="nav-home">Home</a>
         <a href="nosotros.html" data-i18n="nav-nosotros">Nosotros</a>
         <a href="bodega.html" data-i18n="nav-bodega">Bodega</a>
         <a href="vinedos.html" data-i18n="nav-vinedos">Viñedos</a>
-        <div class="nav-dropdown">
-          <a href="#" data-i18n="nav-vinos">Vinos</a>
-          <div class="dropdown-menu">
-            <a href="familia-blanco.html">Familia Blanco</a>
-            <a href="mairena.html">Mairena</a>
-            <a href="just-please.html">Just Please</a>
-            <a href="pampa-del-sebo.html">Pampa del Sebo</a>
-          </div>
-        </div>
+        <a href="index.html#vinos" data-i18n="nav-vinos">Vinos</a>
         <a href="turismo.html" data-i18n="nav-turismo">Turismo</a>
         <a href="contacto.html" data-i18n="nav-contacto">Contacto</a>
-        <div class="lang-switcher">
-          <button onclick="switchLanguage('es')" data-lang="es" title="Español">
-            <img src="https://flagcdn.com/w40/ar.png" alt="Español">
-          </button>
-          <button onclick="switchLanguage('en')" data-lang="en" title="English">
-            <img src="https://flagcdn.com/w40/gb.png" alt="English">
-          </button>
-          <button onclick="switchLanguage('pt')" data-lang="pt" title="Português">
-            <img src="https://flagcdn.com/w40/br.png" alt="Português">
-          </button>
-        </div>
-      </nav>
-      <button class="mobile-menu-btn">☰</button>
+    </nav>
+    <div class="lang-switcher">
+      <button data-lang="es" lang="es">Español</button>
+      <button data-lang="en" lang="en">English</button>
+      <button data-lang="pt" lang="pt">Português</button>
     </div>
-  </header>
+  </dialog>
 
   <!-- Hero Section -->
   <section class="hero">
+    <div class="landscape" aria-hidden="true">
+      <img src="images/familia-blanco-hero.jpg" alt="" fetchpriority="high">
+      <img src="images/bodega-hero.jpg" alt="" hidden>
+      <img src="images/tourism-hero.jpg" alt="" hidden>
+    </div>
     <div class="hero-content">
       <p class="hero-subtitle" data-i18n="hero-subtitle">Desde 1989</p>
       <h1 data-i18n="hero-title">Pasión por la tierra y el vino</h1>
-      <div class="hero-values">
-        <span data-i18n="hero-value-1">Innovación y Tradición.</span>
-        <span data-i18n="hero-value-2">Esfuerzo y Dedicación.</span>
-        <span data-i18n="hero-value-3">Paciencia y Calidad.</span>
+      <a href="turismo.html#experiencias" class="discover"><span data-i18n="turismo-reservar">Reservar</span> ↗</a>
+      <a href="#vinos" class="discover" hidden><span data-i18n="wines-title">Nuestros Vinos</span> ↓</a>
+      <a href="contacto.html" class="discover" hidden><span data-i18n="nav-contacto">Contacto</span> ↗</a>
+    </div>
+    <div class="gallery-bar">
+      <span>Alto Agrelo · Mendoza</span>
+      <div class="gallery-controls">
+        <button type="button" class="pause" data-label="pause-gallery" aria-label="Pausar carrusel" hidden>Ⅱ</button>
+        <button type="button" title="←" aria-label="Anterior">←</button>
+        <output>01 / 03</output>
+        <button type="button" title="→" aria-label="Siguiente">→</button>
       </div>
     </div>
   </section>
 
   <!-- Wines Section -->
-  <section class="section section-light">
+  <section id="vinos" class="section section-light">
     <div class="container">
       <div class="section-title">
         <h2 data-i18n="wines-title">Nuestros Vinos</h2>
         <p data-i18n="wines-subtitle">Descubrí nuestra selección de vinos de alta gama</p>
       </div>
-      <div class="wines-grid">
-        <a href="familia-blanco.html" class="wine-card">
-          <img src="images/wine-pampa-del-sebo.jpg" alt="Familia Blanco">
-          <div class="wine-card-content">
+      <div class="collection">
+        <a href="familia-blanco.html" class="collection-link line-0">
+          <img src="images/bottles/familia-blanco-blend.png" alt="" loading="lazy">
+          <div class="collection-copy">
             <h3>Familia Blanco</h3>
             <p data-i18n="wine-fb-desc">Nuestra línea premium</p>
           </div>
         </a>
-        <a href="mairena.html" class="wine-card">
-          <img src="images/wine-familia-blanco.jpg" alt="Mairena">
-          <div class="wine-card-content">
+        <a href="mairena.html" class="collection-link line-1">
+          <img src="images/bottles/mairena-reserva-malbec.png" alt="" loading="lazy">
+          <div class="collection-copy">
             <h3>Mairena</h3>
             <p data-i18n="wine-mairena-desc">Elegancia y carácter</p>
           </div>
         </a>
-        <a href="just-please.html" class="wine-card">
-          <img src="images/wine-just-please.jpg" alt="Just Please">
-          <div class="wine-card-content">
+        <a href="just-please.html" class="collection-link line-2">
+          <img src="images/bottles/just-rose.png" alt="" loading="lazy">
+          <div class="collection-copy">
             <h3>Just Wine Please</h3>
             <p data-i18n="wine-jp-desc">Casual y moderno</p>
           </div>
         </a>
-        <a href="pampa-del-sebo.html" class="wine-card">
-          <img src="images/wine-mairena.jpg" alt="Pampa del Sebo">
-          <div class="wine-card-content">
+        <a href="pampa-del-sebo.html" class="collection-link line-3">
+          <img src="images/bottles/pampa-gran-reserva.png" alt="" loading="lazy">
+          <div class="collection-copy">
             <h3>Pampa del Sebo</h3>
             <p data-i18n="wine-pampa-desc">Tradición argentina</p>
           </div>
@@ -106,12 +109,17 @@
     </div>
   </section>
 
+  <div class="hero-values">
+    <span data-i18n="hero-value-1">Innovación y Tradición.</span>
+    <span data-i18n="hero-value-2">Esfuerzo y Dedicación.</span>
+    <span data-i18n="hero-value-3">Paciencia y Calidad.</span>
+  </div>
   <!-- About Section -->
   <section class="section section-gray">
     <div class="container">
       <div class="two-col-grid">
         <div class="content-image">
-          <img src="images/about-bodega.jpg" alt="Bodega Familia Blanco">
+          <img class="family-portrait" src="images/hero-main.jpg" alt="Familia Blanco" loading="lazy">
         </div>
         <div class="content-text">
           <h2 data-i18n="about-title">Conocenos</h2>
@@ -142,6 +150,13 @@
   <!-- Footer -->
   <footer>
     <div class="container">
+      <div class="footer-brand">
+        <a href="#inicio"><img src="images/logo.png" alt="Familia Blanco Wines"></a>
+        <a href="turismo.html#experiencias" class="footer-visit">
+          <span data-i18n="tourism-btn">Reservar visita</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
       <div class="footer-grid">
         <div class="footer-col">
           <h4 data-i18n="footer-ubicacion">Ubicación</h4>
@@ -172,6 +187,14 @@
         </div>
       </div>
       <div class="footer-bottom">
+        <nav class="footer-nav">
+          <a href="nosotros.html" data-i18n="nav-nosotros">Nosotros</a>
+          <a href="bodega.html" data-i18n="nav-bodega">Bodega</a>
+          <a href="vinedos.html" data-i18n="nav-vinedos">Viñedos</a>
+          <a href="index.html#vinos" data-i18n="nav-vinos">Vinos</a>
+          <a href="turismo.html" data-i18n="nav-turismo">Turismo</a>
+          <a href="contacto.html" data-i18n="nav-contacto">Contacto</a>
+        </nav>
         <p data-i18n="footer-copyright">&copy; 2027 Familia Blanco Wines. Todos los derechos reservados.</p>
       </div>
     </div>
@@ -183,26 +206,6 @@
   </a>
 
   <script src="js/translations.js"></script>
-  <script>
-    // Simple mobile menu toggle
-    const mobileBtn = document.querySelector('.mobile-menu-btn');
-    const nav = document.querySelector('.nav-desktop');
-
-    mobileBtn.addEventListener('click', () => {
-      if (nav.style.display === 'flex') {
-        nav.style.display = 'none';
-      } else {
-        nav.style.display = 'flex';
-        nav.style.position = 'absolute';
-        nav.style.top = '100%';
-        nav.style.left = '0';
-        nav.style.right = '0';
-        nav.style.background = 'white';
-        nav.style.flexDirection = 'column';
-        nav.style.padding = '20px';
-        nav.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
-      }
-    });
-  </script>
+  <script src="js/site.js"></script>
 </body>
 </html>

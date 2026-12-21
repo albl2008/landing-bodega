@@ -1,6 +1,35 @@
 // Translation system for Familia Blanco Wines
 const translations = {
+  // Wine cards
+  'note-familia-blanco-blend': { es: 'El Malbec lidera este corte con Bonarda, Cabernet Sauvignon y Cabernet Franc. Al abrirse, aparecen frutos negros, café y chocolate amargo.', en: 'Malbec leads this blend of Bonarda, Cabernet Sauvignon and Cabernet Franc. As it opens up, dark fruit, coffee and bittersweet chocolate emerge.' },
+  'note-familia-blanco-sauvignon': { es: 'Flores y durazno blanco en nariz. Fermenta y se cría en barricas francesas, con un paso seco y fresco por boca.', en: 'Floral aromas mingle with white peach. Fermented and aged in French oak, it stays dry and fresh on the palate.' },
+  'note-just-malbec': { es: 'Reúne uvas de nuestras tres fincas en un Malbec fresco y sedoso, sin paso por madera. Probalo con empanadas o asado.', en: 'Grapes from our three vineyards come together in this fresh, silky, unoaked Malbec. Try it with empanadas or grilled meats.' },
+  'note-just-rose': { es: 'Un rosado de 60 % Pinot Noir y 40 % Malbec. Cosechamos las uvas a mano a 1.000 metros de altura en Alto Agrelo.', en: 'A rosé of 60% Pinot Noir and 40% Malbec, handpicked at 1,000 metres in Alto Agrelo.' },
+  'note-just-white': { es: 'Sauvignon Blanc, Chardonnay y Torrontés se unen en este blanco de Alto Agrelo, fermentado en acero a 15 °C.', en: 'This white from Alto Agrelo brings together Sauvignon Blanc, Chardonnay and Torrontés, fermented in stainless steel at 15 °C.' },
+  'note-just-bubble': { es: 'Este espumante rosado de Chardonnay y Pinot Noir descansa seis meses sobre sus lías. Servilo entre 6 y 8 °C.', en: 'This sparkling rosé of Chardonnay and Pinot Noir spends six months on the lees. Serve at 6–8 °C.' },
+  'note-pampa-malbec': { es: 'Un Malbec de Ugarteche sin paso por madera. Combina frescura y buen volumen en boca con una textura sedosa.', en: 'An unoaked Malbec from Ugarteche with a fresh, generous palate and a silky texture.' },
+  'note-pampa-malbec-reserva': { es: 'La cosecha temprana conserva la frescura de la ciruela y la violeta. Seis meses en roble francés suman notas tostadas y especiadas.', en: 'Early picking preserves fresh plum and violet notes. Six months in French oak add hints of toast and spice.' },
+  'note-pampa-gran-reserva': { es: 'Seleccionamos uvas de dos parcelas de Ugarteche. Tras doce meses en roble francés, la cereza y la ciruela se combinan con vainilla y un toque ahumado.', en: 'We select grapes from two plots in Ugarteche. After twelve months in French oak, cherry and plum mingle with vanilla and a hint of smoke.' },
+  'note-mairena-reserva-malbec': { es: 'Un Malbec con cuerpo y estructura. Pasa doce meses en roble francés y al menos un año en botella.', en: 'A full-bodied, structured Malbec aged for twelve months in French oak and at least a year in bottle.' },
+  'note-mairena-reserva-bonarda': { es: 'Grosellas, cerezas y arándanos maduros acompañan sus taninos suaves. Va muy bien con pastas rellenas.', en: 'Ripe currants, cherries and blueberries meet soft tannins. A lovely match for stuffed pasta.' },
+  'note-mairena-reserva-blend': { es: 'El Malbec aporta fruta roja madura y el Cabernet Franc, un toque de pimiento verde. La Bonarda redondea los taninos.', en: 'Malbec brings ripe red fruit and Cabernet Franc adds a hint of green pepper. Bonarda rounds out the tannins.' },
+  'note-mairena-desafio-espumante': { es: 'La segunda fermentación ocurre en botella. Tras 28 meses sobre lías, los frutos rojos se combinan con notas de pan tostado.', en: 'The second fermentation takes place in the bottle. After 28 months on the lees, red fruit mingles with notes of toast.' },
+  'note-mairena-desafio-tinto': { es: 'Una Bonarda de cosecha temprana, fresca y jugosa. La embotellamos sin filtrar y sin paso por madera.', en: 'A fresh, juicy Bonarda made from early-picked grapes. We bottle it unfiltered, without oak ageing.' },
+  'note-mairena-desafio-sauvignon': { es: 'Aromas cítricos y de fruta fresca, con un toque de manteca en boca. Pasa ocho meses en barricas francesas de 600 litros.', en: 'Citrus and fresh fruit aromas give way to a buttery note on the palate. Aged for eight months in 600-litre French oak barrels.' },
+  'note-mairena-ocasion-bonarda': { es: 'De un viñedo de más de 40 años nace esta Bonarda de taninos suaves, con notas de frutos rojos, vainilla y chocolate.', en: 'Vines over 40 years old give this Bonarda soft tannins and notes of red fruit, vanilla and chocolate.' },
+  'note-mairena-ocasion-malbec': { es: 'Un Malbec de cosecha temprana de Finca Don Miguel. Se destacan la ciruela fresca, las violetas y un final largo.', en: 'An early-picked Malbec from Finca Don Miguel with notes of fresh plum and violets and a long finish.' },
+  'note-mairena-ocasion-cabernet': { es: 'Frambuesas, frutos negros y pimientos asados en nariz. En boca tiene taninos firmes y un final largo con notas ahumadas.', en: 'Raspberry, dark fruit and roasted pepper aromas lead to firm tannins and a long, smoky finish.' },
+  'note-mairena-ocasion-torrontes': { es: 'Un blanco muy aromático, elaborado sin madera. Su acidez natural le da frescura y un final persistente.', en: 'An intensely aromatic, unoaked white with lively natural acidity and a lingering finish.' },
+  'note-mairena-ocasion-sauvignon': { es: 'El pomelo y las frutas tropicales se combinan con un toque herbal de ruda. De cuerpo medio y final largo.', en: 'Grapefruit and tropical fruit mingle with a subtle herbal note of rue. Medium-bodied with a long finish.' },
+  'note-mairena-ocasion-espumante': { es: 'Un rosado de Chardonnay y Pinot Noir de Alto Agrelo. Sus burbujas nacen en una segunda fermentación en tanques de acero por el método Charmat.', en: 'A rosé of Chardonnay and Pinot Noir from Alto Agrelo. Its bubbles come from a second fermentation in stainless steel tanks using the Charmat method.' },
+
   // Navigation
+  'pause-gallery': { es: 'Pausar carrusel', en: 'Pause slideshow' },
+  'menu': { es: 'Menú', en: 'Menu' },
+  'close-menu': { es: 'Cerrar menú', en: 'Close menu' },
+  'next-line': { es: 'Siguiente colección', en: 'Next collection' },
+  'prev': { es: 'Anterior', en: 'Previous' },
+  'next': { es: 'Siguiente', en: 'Next' },
   'nav-home': { es: 'Home', en: 'Home' },
   'nav-nosotros': { es: 'Nosotros', en: 'About Us' },
   'nav-bodega': { es: 'Bodega', en: 'Winery' },
@@ -55,17 +84,14 @@ const translations = {
   'team-gabriel-role': { es: 'Fundador, Director General de Fincas', en: 'Founder, General Director of Estates' },
   'team-monica-role': { es: 'Fundadora, Directora General de Bodega', en: 'Founder, General Director of Winery' },
   'team-rocio-role': { es: 'Marketing y Finanzas', en: 'Marketing and Finance' },
+  'team-lucia-role': { es: 'Coordinación, agenda y abastecimiento', en: 'Coordination, scheduling and procurement' },
   'team-gabriel-l-role': { es: 'Producción y Comercio Internacional', en: 'Production and International Trade' },
-  'value-tradicion': { es: 'Tradición', en: 'Tradition' },
-  'value-compromiso': { es: 'Compromiso', en: 'Commitment' },
-  'value-dedicacion': { es: 'Dedicación', en: 'Dedication' },
-  'value-trabajo': { es: 'Trabajo en equipo', en: 'Teamwork' },
-  'value-trayectoria': { es: 'Trayectoria', en: 'Track Record' },
-  'value-honestidad': { es: 'Honestidad', en: 'Honesty' },
-  'value-transparencia': { es: 'Transparencia', en: 'Transparency' },
-  'value-responsabilidad': { es: 'Responsabilidad', en: 'Responsibility' },
-  'value-etica': { es: 'Ética', en: 'Ethics' },
-  'value-medioambiente': { es: 'Respeto por el medio ambiente', en: 'Environmental Respect' },
+  'values-tierra': { es: 'La tierra', en: 'The land' },
+  'values-tierra-text': { es: 'Nuestra tradición empieza en el viñedo. Cuidar el suelo y el agua es nuestra manera de trabajar con respeto por el medio ambiente.', en: 'Our tradition begins in the vineyard. We show our respect for the environment by caring for the soil and the water.' },
+  'values-familia': { es: 'La familia', en: 'Family' },
+  'values-familia-text': { es: 'Tres generaciones compartimos el trabajo de la bodega. Nuestra trayectoria se construye con dedicación, compromiso y trabajo en equipo.', en: 'Three generations share the work at our winery. Dedication, commitment and teamwork have shaped our history.' },
+  'values-palabra': { es: 'La palabra', en: 'Our word' },
+  'values-palabra-text': { es: 'Para nosotros, la ética se practica en lo cotidiano. Es hablar con honestidad y transparencia de cómo hacemos el vino y asumir la responsabilidad de cada decisión.', en: 'For us, ethics is an everyday practice. It means being honest and transparent about how we make our wine and taking responsibility for each decision.' },
 
   // Bodega page
   'bodega-hero-title': { es: 'La Bodega', en: 'The Winery' },
@@ -100,10 +126,18 @@ const translations = {
   'terroir-riego': { es: 'Riego: Sistema de goteo con agua de deshielo', en: 'Irrigation: Drip system with snowmelt water' },
 
   // Turismo page
+  'turismo-blending-badge': { es: 'Creá tu propio vino', en: 'Create your own wine' },
+  'turismo-owner-badge': { es: 'Visita con los dueños', en: 'Tour with the owners' },
+  'turismo-bonarda-badge': { es: 'Una uva, cinco estilos', en: 'One grape, five styles' },
+  'turismo-destacados-badge': { es: 'Del viñedo al maridaje', en: 'From vines to wine pairings' },
   'turismo-hero-title': { es: 'Experiencias', en: 'Experiences' },
   'turismo-hero-subtitle': { es: 'Descubrí el verdadero mundo del vino', en: 'Discover the true world of wine' },
   'turismo-intro-title': { es: 'Viví una experiencia única', en: 'Live a unique experience' },
   'turismo-intro-text': { es: 'Te invitamos a explorar nuestros viñedos, conocer el proceso de elaboración y degustar nuestros vinos en un entorno personalizado y acogedor.', en: 'We invite you to explore our vineyards, learn about the winemaking process and taste our wines in a personalized and welcoming environment.' },
+  'turismo-location': { es: 'Alto Agrelo · Mendoza', en: 'Alto Agrelo · Mendoza' },
+  'turismo-explore': { es: 'Conocé las experiencias ↓', en: 'Explore the experiences ↓' },
+  'turismo-program-kicker': { es: 'El programa', en: 'The programme' },
+  'turismo-program-text': { es: 'Elegí la forma de acercarte al vino que más se parezca a vos.', en: 'Choose the way of discovering wine that feels most like you.' },
   'turismo-owner-title': { es: 'Owner Session', en: 'Owner Session' },
   'turismo-owner-desc': { es: 'Visita guiada por los dueños con una conversación relajada sobre los vinos, la bodega y la herencia familiar.', en: 'Guided tour by the owners with a relaxed conversation about wines, the winery and family heritage.' },
   'turismo-duracion': { es: 'Duración:', en: 'Duration:' },
@@ -193,7 +227,7 @@ const translations = {
   // Familia Blanco page
   'fb-hero-subtitle': { es: 'Línea ícono de la bodega', en: 'The winery\'s iconic line' },
   'fb-premium-title': { es: 'Nuestra Línea Premium', en: 'Our Premium Line' },
-  'fb-premium-text': { es: 'Línea ícono de la bodega y lleva el nombre de la familia. El primer vintage que lanzó la marca fue el 2013, conmemorando la inauguración de la bodega.', en: 'The winery\'s iconic line bearing the family name. The first vintage released was 2013, commemorating the winery\'s inauguration.' },
+  'fb-premium-text': { es: 'Nuestra línea ícono lleva el apellido de la familia y nació para celebrar la inauguración de la bodega.', en: 'Our signature collection bears our family name and was created to celebrate the opening of the winery.' },
 
   // Mairena page
   'mairena-hero-subtitle': { es: 'Elegancia y carácter en cada copa', en: 'Elegance and character in every glass' },
@@ -223,6 +257,36 @@ const translations = {
 };
 
 const portugueseTranslations = {
+  'note-familia-blanco-blend': 'O Malbec lidera este corte com Bonarda, Cabernet Sauvignon e Cabernet Franc. Na taça, surgem notas de frutas negras, café e chocolate amargo.',
+  'note-familia-blanco-sauvignon': 'Flores e pêssego branco no aroma. Fermenta e amadurece em barricas francesas, com paladar seco e fresco.',
+  'note-just-malbec': 'Uvas das nossas três propriedades dão origem a um Malbec fresco e sedoso, sem passagem por madeira. Experimente com empanadas ou churrasco.',
+  'note-just-rose': 'Um rosé de 60% Pinot Noir e 40% Malbec, com uvas colhidas à mão a 1.000 metros de altitude em Alto Agrelo.',
+  'note-just-white': 'Sauvignon Blanc, Chardonnay e Torrontés se unem neste branco de Alto Agrelo, fermentado em aço inox a 15 °C.',
+  'note-just-bubble': 'Este espumante rosé de Chardonnay e Pinot Noir passa seis meses sobre as borras. Sirva entre 6 e 8 °C.',
+  'note-pampa-malbec': 'Um Malbec de Ugarteche sem passagem por madeira. Combina frescor e bom volume em boca com textura sedosa.',
+  'note-pampa-malbec-reserva': 'A colheita precoce preserva o frescor da ameixa e da violeta. Seis meses em carvalho francês acrescentam notas tostadas e de especiarias.',
+  'note-pampa-gran-reserva': 'Selecionamos uvas de duas parcelas de Ugarteche. Após doze meses em carvalho francês, cereja e ameixa se combinam com baunilha e um toque defumado.',
+  'note-mairena-reserva-malbec': 'Um Malbec encorpado e estruturado. Passa doze meses em carvalho francês e pelo menos um ano em garrafa.',
+  'note-mairena-reserva-bonarda': 'Groselhas, cerejas e mirtilos maduros acompanham os taninos macios. Combina muito bem com massas recheadas.',
+  'note-mairena-reserva-blend': 'O Malbec traz frutas vermelhas maduras e o Cabernet Franc, um toque de pimentão verde. A Bonarda suaviza os taninos.',
+  'note-mairena-desafio-espumante': 'A segunda fermentação acontece na garrafa. Após 28 meses sobre as borras, frutas vermelhas se combinam com notas de pão torrado.',
+  'note-mairena-desafio-tinto': 'Uma Bonarda de colheita precoce, fresca e suculenta. Engarrafamos sem filtrar e sem passagem por madeira.',
+  'note-mairena-desafio-sauvignon': 'Aromas cítricos e de frutas frescas, com um toque amanteigado em boca. Passa oito meses em barricas francesas de 600 litros.',
+  'note-mairena-ocasion-bonarda': 'De um vinhedo com mais de 40 anos nasce esta Bonarda de taninos macios, com notas de frutas vermelhas, baunilha e chocolate.',
+  'note-mairena-ocasion-malbec': 'Um Malbec de colheita precoce da Finca Don Miguel. Destacam-se a ameixa fresca, as violetas e o final longo.',
+  'note-mairena-ocasion-cabernet': 'Framboesas, frutas negras e pimentões assados no aroma. Em boca, tem taninos firmes e final longo com notas defumadas.',
+  'note-mairena-ocasion-torrontes': 'Um branco muito aromático, sem passagem por madeira. A acidez natural traz frescor e um final persistente.',
+  'note-mairena-ocasion-sauvignon': 'Toranja e frutas tropicais se combinam com um toque herbal de arruda. Tem corpo médio e final longo.',
+  'note-mairena-ocasion-espumante': 'Um rosé de Chardonnay e Pinot Noir de Alto Agrelo. Suas borbulhas nascem na segunda fermentação em tanques de aço pelo método Charmat.',
+
+  'team-lucia-role': 'Coordenação, gestão da agenda e suprimentos',
+  'pause-gallery': 'Pausar apresentação',
+  'turismo-blending-badge': 'Crie seu próprio vinho',
+  'turismo-owner-badge': 'Visita com os proprietários',
+  'turismo-bonarda-badge': 'Uma uva, cinco estilos',
+  'turismo-destacados-badge': 'Do vinhedo à harmonização',
+  'menu': 'Menu', 'close-menu': 'Fechar menu', 'next-line': 'Próxima coleção',
+  'prev': 'Anterior', 'next': 'Próxima',
   'nav-home': 'Início', 'nav-nosotros': 'Sobre nós', 'nav-bodega': 'Vinícola', 'nav-vinedos': 'Vinhedos', 'nav-vinos': 'Vinhos', 'nav-turismo': 'Turismo', 'nav-tienda': 'Loja online', 'nav-contacto': 'Contato',
   'hero-subtitle': 'Desde 1989', 'hero-title': 'Paixão pela terra e pelo vinho', 'hero-value-1': 'Inovação e tradição.', 'hero-value-2': 'Esforço e dedicação.', 'hero-value-3': 'Paciência e qualidade.',
   'wines-title': 'Nossos vinhos', 'wines-subtitle': 'Conheça nossa seleção de vinhos premium', 'wine-fb-desc': 'Nossa linha premium', 'wine-mairena-desc': 'Elegância e personalidade', 'wine-jp-desc': 'Casual e moderno', 'wine-pampa-desc': 'Tradição argentina',
@@ -231,10 +295,15 @@ const portugueseTranslations = {
   'footer-ubicacion': 'Localização', 'footer-contacto': 'Contato', 'footer-turismo': 'Turismo', 'footer-seguinos': 'Siga-nos', 'footer-copyright': '© 2027 Familia Blanco Wines. Todos os direitos reservados.',
   'nosotros-hero-title': 'Sobre nós', 'nosotros-hero-subtitle': 'Três gerações de paixão pela terra e pelo vinho', 'nosotros-historia-title': 'Nossa história', 'nosotros-historia-text1': 'Com a tradição enraizada em três gerações de agricultores espanhóis e a visão de contribuir para uma vitivinicultura inovadora, nós, Mónica e Gabriel, começamos nos anos 80 o maravilhoso caminho do trabalho com a terra.', 'nosotros-historia-text2': 'Em 2005, junto com nossos cinco filhos — Ivana, Rocío, Lucía, Gabriel e Álvaro — fundamos a Bodega Familia Blanco, dedicada à produção meticulosa e ao controle de qualidade em cada etapa do processo.', 'nosotros-valores-title': 'Nossos valores', 'nosotros-valores-subtitle': 'Os princípios que guiam nosso trabalho todos os dias', 'nosotros-proposito-title': 'Nosso propósito', 'nosotros-proposito-text': 'Compartilhar com o mundo a forma honesta e consciente com que trabalhamos, oferecendo experiências únicas por meio de produtos singulares e inovadores.', 'nosotros-equipo-title': 'Nossa equipe', 'nosotros-equipo-subtitle': 'As pessoas por trás de cada garrafa',
   'team-gabriel-role': 'Fundador, Diretor-Geral das Fazendas', 'team-monica-role': 'Fundadora, Diretora-Geral da Vinícola', 'team-rocio-role': 'Marketing e Finanças', 'team-gabriel-l-role': 'Produção e Comércio Internacional',
-  'value-tradicion': 'Tradição', 'value-compromiso': 'Compromisso', 'value-dedicacion': 'Dedicação', 'value-trabajo': 'Trabalho em equipe', 'value-trayectoria': 'Trajetória', 'value-honestidad': 'Honestidade', 'value-transparencia': 'Transparência', 'value-responsabilidad': 'Responsabilidade', 'value-etica': 'Ética', 'value-medioambiente': 'Respeito ao meio ambiente',
+  'values-tierra': 'A terra',
+  'values-tierra-text': 'Nossa tradição começa no vinhedo. Cuidar do solo e da água é a nossa forma de trabalhar com respeito ao meio ambiente.',
+  'values-familia': 'A família',
+  'values-familia-text': 'Três gerações compartilham o trabalho na vinícola. Nossa trajetória é fruto de dedicação, compromisso e trabalho em equipe.',
+  'values-palabra': 'A palavra',
+  'values-palabra-text': 'Para nós, a ética se pratica no dia a dia. É falar com honestidade e transparência sobre como fazemos o vinho e assumir a responsabilidade por cada decisão.',
   'bodega-hero-title': 'A vinícola', 'bodega-hero-subtitle': 'Onde a tradição encontra a inovação', 'bodega-nuestra-title': 'Nossa vinícola', 'bodega-nuestra-text1': 'Nossa vinícola está localizada na Finca Don Gabriel, na região de Los Cerrillos–Alto Agrelo, em Luján de Cuyo. Inaugurada em 2013, possui capacidade de produção de 262.000 litros por ano.', 'bodega-nuestra-text2': 'Utilizamos diversos recipientes de vinificação, incluindo barricas de carvalho francês de primeira qualidade, que nos permitem desenvolver vinhos de grande complexidade e elegância.', 'bodega-espumantes-title': 'Sala de espumantes', 'bodega-espumantes-text1': 'Contamos com uma sala especialmente projetada para a elaboração de espumantes pelo método tradicional (champenoise).', 'bodega-espumantes-text2': 'Neste espaço único, as garrafas repousam por anos aguardando o momento ideal da degola, desenvolvendo as bolhas finas e os aromas complexos que caracterizam nossos espumantes premium.', 'bodega-espumantes-btn': 'Conheça nossos espumantes', 'bodega-capacidad-title': 'Capacidade de produção', 'bodega-capacidad-subtitle': '262.000 litros anuais de vinhos de alta qualidade', 'bodega-tanques-title': 'Tanques de aço', 'bodega-tanques-text': 'Fermentação controlada para preservar o frescor e os aromas varietais de cada uva.', 'bodega-barricas-title': 'Barricas de carvalho', 'bodega-barricas-text': 'Carvalho francês de primeira qualidade para o envelhecimento de nossos vinhos reserva e grande reserva.', 'bodega-cava-title': 'Adega de guarda', 'bodega-cava-text': 'Condições ideais de temperatura e umidade para o envelhecimento em garrafa.',
   'vinedos-title': 'Nossos vinhedos', 'vinedos-quote': '"Cave a terra e encontrará um tesouro... Só que deve cavar com a fé de um lavrador" Kahlil Gibran', 'vinedos-intro-title': 'Três fazendas em Alto Agrelo', 'vinedos-intro-text': 'Possuímos 389 hectares no total, dos quais 65 são cultivados com vinhedos. Também produzimos alho, tomate, cebola, abóbora, pimentões e sementes.', 'terroir-title': 'Alto Agrelo', 'terroir-text-1': 'Nossas fazendas ficam em Alto Agrelo, uma das regiões vitivinícolas mais prestigiadas de Mendoza, localizada a aproximadamente 1.000 metros acima do nível do mar.', 'terroir-text-2': 'Essa altitude, combinada com solos aluviais e clima seco com grande amplitude térmica, cria as condições ideais para o cultivo de uvas de alta qualidade, especialmente Malbec.', 'terroir-altitud': 'Altitude: ~1.000 m acima do nível do mar', 'terroir-clima': 'Clima: Continental seco', 'terroir-precipitaciones': 'Precipitação: 200 mm anuais', 'terroir-riego': 'Irrigação: Sistema de gotejamento com água do degelo',
-  'turismo-hero-title': 'Experiências', 'turismo-hero-subtitle': 'Descubra o verdadeiro mundo do vinho', 'turismo-intro-title': 'Viva uma experiência única', 'turismo-intro-text': 'Convidamos você a explorar nossos vinhedos, conhecer o processo de elaboração e degustar nossos vinhos em um ambiente personalizado e acolhedor.', 'turismo-duracion': 'Duração:', 'turismo-vinos': 'Vinhos:', 'turismo-grupo': 'Grupo:', 'turismo-incluye': 'Inclui:', 'turismo-horarios': 'Horários:', 'turismo-bebida': 'Bebida:', 'turismo-gastronomia': 'Gastronomia:', 'turismo-destacado': 'Destaque:', 'turismo-bebidas': 'Bebidas:', 'turismo-juegos': 'Jogos:', 'turismo-para-ninos': 'Para crianças:', 'turismo-para-adultos': 'Para adultos:', 'turismo-reservar': 'Reservar',
+  'turismo-hero-title': 'Experiências', 'turismo-hero-subtitle': 'Descubra o verdadeiro mundo do vinho', 'turismo-intro-title': 'Viva uma experiência única', 'turismo-intro-text': 'Convidamos você a explorar nossos vinhedos, conhecer o processo de elaboração e degustar nossos vinhos em um ambiente personalizado e acolhedor.', 'turismo-location': 'Alto Agrelo · Mendoza', 'turismo-explore': 'Conheça as experiências ↓', 'turismo-program-kicker': 'O programa', 'turismo-program-text': 'Escolha a forma de se aproximar do vinho que mais combina com você.', 'turismo-duracion': 'Duração:', 'turismo-vinos': 'Vinhos:', 'turismo-grupo': 'Grupo:', 'turismo-incluye': 'Inclui:', 'turismo-horarios': 'Horários:', 'turismo-bebida': 'Bebida:', 'turismo-gastronomia': 'Gastronomia:', 'turismo-destacado': 'Destaque:', 'turismo-bebidas': 'Bebidas:', 'turismo-juegos': 'Jogos:', 'turismo-para-ninos': 'Para crianças:', 'turismo-para-adultos': 'Para adultos:', 'turismo-reservar': 'Reservar',
   'turismo-sinestesia-badge': 'Experiência imersiva', 'turismo-sinestesia-title': 'Sinestesia', 'turismo-sinestesia-desc': 'Uma experiência de vanguarda baseada na neurociência que desafia os sentidos, desde o solo aluvial até uma degustação harmonizada transformadora.', 'turismo-sinestesia-incluye': '6 vinhos: taça de boas-vindas, vinho de barrica e vinhos da biblioteca', 'turismo-sinestesia-gastronomia': 'Petisco de boas-vindas e 4 etapas inspiradas nas estações', 'turismo-sinestesia-destacado': 'Experiência sonora imersiva em áudio 8D', 'turismo-sinestesia-duracion': '2 horas', 'turismo-sinestesia-horarios': 'Consulte disponibilidade · vagas limitadas',
   'turismo-jugando-badge': 'O vinho de forma lúdica', 'turismo-jugando-title': 'Brincando com os Blanco', 'turismo-jugando-desc': 'Um passeio para descobrir a vitivinicultura de forma lúdica, divertida e descontraída, acompanhado de drinques e comida.', 'turismo-jugando-bebidas': 'Drinques autorais BonardaBerry e FruBrut, e vinhos Just Please', 'turismo-jugando-gastronomia': 'Mini choripán, empanada, tábua de frios e trufas de chocolate', 'turismo-jugando-juegos': 'Os oito passos, Vinorama e os clássicos de sempre', 'turismo-jugando-horarios': 'Sextas e sábados, 17:30', 'turismo-jugando-grupo': 'Atividade em grupo · mínimo de 6 pessoas · somente maiores de 18 anos',
   'turismo-mini-badge': 'Para descobrir em família', 'turismo-mini-title': 'Mini Exploradores', 'turismo-mini-desc': 'Uma visita pensada para explorar a natureza e o vinho em família, com atividades adaptadas a cada grupo e idade.', 'turismo-mini-ninos': 'Caça ao tesouro, jogo sensorial, arte e visita guiada', 'turismo-mini-adultos': 'Visita e degustação de 5 vinhos, azeite de oliva e gastronomia', 'turismo-mini-horarios': 'Segunda a sexta, 14:00 · sábados, 11:30', 'turismo-mini-grupo': 'Atividade em grupo · mínimo de 6 crianças',
@@ -244,7 +313,7 @@ const portugueseTranslations = {
   'turismo-destacados-title': 'Os Destaques', 'turismo-destacados-desc': 'Visita ao vinhedo e à calicata, concluindo com harmonizações de vinho e comida que envolvem todos os sentidos.', 'turismo-destacados-duracion': '1,5 hora', 'turismo-destacados-horarios': 'Segunda a sexta 9:30 | 11:30 | 15:00 / sábado 9:30 | 11:30', 'turismo-destacados-vinos': '5 rótulos selecionados', 'turismo-destacados-incluye': 'Queijos, frutas secas e sobremesas', 'turismo-cta-title': 'Reserve sua experiência', 'turismo-cta-text': 'Escreva para consultar disponibilidade, promoções e organizar sua visita.', 'turismo-cta-btn': 'Falar pelo WhatsApp',
   'contacto-title': 'Contato', 'contacto-subtitle': 'Estamos aqui para ajudar', 'contacto-hero-title': 'Contato', 'contacto-hero-subtitle': 'Estamos aqui para ajudar', 'contacto-form-title': 'Envie uma mensagem', 'contacto-form-text': 'Preencha o formulário e entraremos em contato em breve.', 'form-nombre': 'Nome', 'form-apellido': 'Sobrenome', 'form-email': 'E-mail', 'form-telefono': 'Telefone', 'form-celular': 'Celular', 'form-asunto': 'Assunto', 'form-mensaje': 'Mensagem', 'form-enviar': 'Enviar mensagem', 'contacto-info-title': 'Informações de contato', 'contacto-direccion': 'Endereço', 'contacto-ubicacion': 'Localização', 'contacto-consultas': 'Consultas e reservas', 'contacto-redes': 'Redes sociais', 'contacto-horarios': 'Horários',
   'ficha-tecnica': 'Ficha técnica', 'ver-ficha': 'Ver ficha técnica', 'ficha-tecnica-pdf': 'Ficha técnica (PDF)', 'btn-comprar': 'Comprar',
-  'fb-hero-subtitle': 'Linha ícone da vinícola', 'fb-premium-title': 'Nossa linha premium', 'fb-premium-text': 'Linha ícone da vinícola que leva o nome da família. A primeira safra lançada foi a de 2013, em comemoração à inauguração da vinícola.',
+  'fb-hero-subtitle': 'Linha ícone da vinícola', 'fb-premium-title': 'Nossa linha premium', 'fb-premium-text': 'Nossa linha ícone leva o sobrenome da família e nasceu para celebrar a inauguração da vinícola.',
   'mairena-hero-subtitle': 'Elegância e personalidade em cada taça', 'mairena-reserva-title': 'Reserva', 'mairena-reserva-text': '3 tintos tranquilos desenvolvidos para paladares exigentes que apreciam vinhos com estrutura, corpo e complexidade. Estágio de 12 meses em carvalho francês e mínimo de um ano de guarda em garrafa.', 'mairena-desafio-title': 'Desafio', 'mairena-desafio-text': 'Vinhos que são, em si mesmos, um desafio para o enólogo no processo de colheita e elaboração. Vinhos experimentais que representam desafios enológicos.', 'mairena-metodo': 'Método Champenoise', 'mairena-tinto': 'Tinto natural', 'mairena-cosecha': 'Colheita precoce', 'mairena-crianza': 'Com estágio em carvalho', 'mairena-ocasion-title': 'Ocasião', 'mairena-ocasion-text': 'Tintos e brancos acessíveis para celebrações e encontros. Os tintos têm 6 meses de estágio em carvalho francês; os brancos priorizam frescor e equilíbrio.',
   'jp-hero-subtitle': 'Uma primeira aproximação aos vinhos argentinos', 'jp-disfrutar-title': 'Vinhos para apreciar', 'jp-disfrutar-text': 'Linha de vinhos desenvolvida para o mercado internacional e para consumidores que estão começando no mundo do vinho, ou experientes que querem um malbec, branco ou rosé agradável e muito fácil de beber.',
   'pampa-hero-subtitle': 'Tradição e história argentina', 'pampa-historia-title': 'História do nome', 'pampa-historia-text1': 'Pampa del Sebo é uma faixa localizada no limite entre Luján de Cuyo e o Vale do Uco, onde antigamente ficava o caminho que conectava esses dois povoados.', 'pampa-historia-text2': 'Era um ponto estratégico onde as carroças ficavam atoladas após as chuvas e eram frequentemente assaltadas. Esse local foi crucial para o controle da coluna do General San Martín durante a Campanha Libertadora da América do Sul.', 'pampa-malbec-title': 'Nossos Malbecs', 'pampa-malbec-subtitle': 'Três expressões da nossa uva emblemática'
@@ -255,6 +324,10 @@ let currentLang = localStorage.getItem('lang') || 'es';
 
 // Apply translations
 function applyTranslations() {
+  document.querySelectorAll('[data-label]').forEach(button => {
+    const key = button.dataset.label;
+    button.setAttribute('aria-label', currentLang === 'pt' ? portugueseTranslations[key] : translations[key][currentLang]);
+  });
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
     const translation = currentLang === 'pt'
@@ -268,7 +341,9 @@ function applyTranslations() {
 
   // Update lang buttons
   document.querySelectorAll('.lang-switcher button').forEach(btn => {
-    btn.classList.toggle('active', btn.getAttribute('data-lang') === currentLang);
+    const active = btn.dataset.lang === currentLang;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-pressed', String(active));
   });
 
   // Update html lang attribute

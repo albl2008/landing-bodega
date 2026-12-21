@@ -16,42 +16,33 @@
 </head>
 <body>
   <!-- Header -->
-  <header>
-    <div class="header-content">
-      <a href="index.html" class="logo">
-        <img src="images/logo.png" alt="Familia Blanco Wines">
-      </a>
-      <nav class="nav-desktop">
+  <header id="inicio">
+    <button class="open-menu" aria-haspopup="dialog" aria-controls="menu"><span data-i18n="menu">Menú</span></button>
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Familia Blanco Wines"></a>
+    <a class="visit" href="turismo.html#experiencias" data-i18n="turismo-reservar">Reservar</a>
+    <div class="lang-switcher quick-lang">
+      <button data-lang="es" lang="es" aria-label="Español">ES</button>
+      <button data-lang="en" lang="en" aria-label="English">EN</button>
+      <button data-lang="pt" lang="pt" aria-label="Português">PT</button>
+    </div>
+  </header>
+  <dialog id="menu" aria-labelledby="menu-label">
+    <form method="dialog"><button autofocus id="menu-label" data-i18n="close-menu">Cerrar menú</button></form>
+    <nav>
         <a href="index.html" data-i18n="nav-home">Home</a>
         <a href="nosotros.html" data-i18n="nav-nosotros">Nosotros</a>
         <a href="bodega.html" data-i18n="nav-bodega">Bodega</a>
-        <a href="vinedos.html" class="active" data-i18n="nav-vinedos">Viñedos</a>
-        <div class="nav-dropdown">
-          <a href="#" data-i18n="nav-vinos">Vinos</a>
-          <div class="dropdown-menu">
-            <a href="familia-blanco.html">Familia Blanco</a>
-            <a href="mairena.html">Mairena</a>
-            <a href="just-please.html">Just Please</a>
-            <a href="pampa-del-sebo.html">Pampa del Sebo</a>
-          </div>
-        </div>
+        <a href="vinedos.html" aria-current="page" class="active" data-i18n="nav-vinedos">Viñedos</a>
+        <a href="index.html#vinos" data-i18n="nav-vinos">Vinos</a>
         <a href="turismo.html" data-i18n="nav-turismo">Turismo</a>
         <a href="contacto.html" data-i18n="nav-contacto">Contacto</a>
-        <div class="lang-switcher">
-          <button onclick="switchLanguage('es')" data-lang="es" title="Español">
-            <img src="https://flagcdn.com/w40/ar.png" alt="Español">
-          </button>
-          <button onclick="switchLanguage('en')" data-lang="en" title="English">
-            <img src="https://flagcdn.com/w40/gb.png" alt="English">
-          </button>
-          <button onclick="switchLanguage('pt')" data-lang="pt" title="Português">
-            <img src="https://flagcdn.com/w40/br.png" alt="Português">
-          </button>
-        </div>
-      </nav>
-      <button class="mobile-menu-btn">☰</button>
+    </nav>
+    <div class="lang-switcher">
+      <button data-lang="es" lang="es">Español</button>
+      <button data-lang="en" lang="en">English</button>
+      <button data-lang="pt" lang="pt">Português</button>
     </div>
-  </header>
+  </dialog>
 
   <!-- Page Hero -->
   <section class="page-hero" style="background-image: url('images/familia-blanco-hero.jpg');">
@@ -139,6 +130,13 @@
   <!-- Footer -->
   <footer>
     <div class="container">
+      <div class="footer-brand">
+        <a href="#inicio"><img src="images/logo.png" alt="Familia Blanco Wines"></a>
+        <a href="turismo.html#experiencias" class="footer-visit">
+          <span data-i18n="tourism-btn">Reservar visita</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
       <div class="footer-grid">
         <div class="footer-col">
           <h4 data-i18n="footer-ubicacion">Ubicación</h4>
@@ -169,6 +167,14 @@
         </div>
       </div>
       <div class="footer-bottom">
+        <nav class="footer-nav">
+          <a href="nosotros.html" data-i18n="nav-nosotros">Nosotros</a>
+          <a href="bodega.html" data-i18n="nav-bodega">Bodega</a>
+          <a href="vinedos.html" data-i18n="nav-vinedos">Viñedos</a>
+          <a href="index.html#vinos" data-i18n="nav-vinos">Vinos</a>
+          <a href="turismo.html" data-i18n="nav-turismo">Turismo</a>
+          <a href="contacto.html" data-i18n="nav-contacto">Contacto</a>
+        </nav>
         <p data-i18n="footer-copyright">&copy; 2027 Familia Blanco Wines. Todos los derechos reservados.</p>
       </div>
     </div>
@@ -180,24 +186,6 @@
   </a>
 
   <script src="js/translations.js"></script>
-  <script>
-    const mobileBtn = document.querySelector('.mobile-menu-btn');
-    const nav = document.querySelector('.nav-desktop');
-    mobileBtn.addEventListener('click', () => {
-      if (nav.style.display === 'flex') {
-        nav.style.display = 'none';
-      } else {
-        nav.style.display = 'flex';
-        nav.style.position = 'absolute';
-        nav.style.top = '100%';
-        nav.style.left = '0';
-        nav.style.right = '0';
-        nav.style.background = 'white';
-        nav.style.flexDirection = 'column';
-        nav.style.padding = '20px';
-        nav.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
-      }
-    });
-  </script>
+  <script src="js/site.js"></script>
 </body>
 </html>

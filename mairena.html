@@ -16,45 +16,37 @@
 </head>
 <body>
   <!-- Header -->
-  <header>
-    <div class="header-content">
-      <a href="index.html" class="logo">
-        <img src="images/logo.png" alt="Familia Blanco Wines">
-      </a>
-      <nav class="nav-desktop">
+  <header id="inicio">
+    <button class="open-menu" aria-haspopup="dialog" aria-controls="menu"><span data-i18n="menu">Menú</span></button>
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Familia Blanco Wines"></a>
+    <a class="visit" href="turismo.html#experiencias" data-i18n="turismo-reservar">Reservar</a>
+    <div class="lang-switcher quick-lang">
+      <button data-lang="es" lang="es" aria-label="Español">ES</button>
+      <button data-lang="en" lang="en" aria-label="English">EN</button>
+      <button data-lang="pt" lang="pt" aria-label="Português">PT</button>
+    </div>
+  </header>
+  <dialog id="menu" aria-labelledby="menu-label">
+    <form method="dialog"><button autofocus id="menu-label" data-i18n="close-menu">Cerrar menú</button></form>
+    <nav>
         <a href="index.html" data-i18n="nav-home">Home</a>
         <a href="nosotros.html" data-i18n="nav-nosotros">Nosotros</a>
         <a href="bodega.html" data-i18n="nav-bodega">Bodega</a>
         <a href="vinedos.html" data-i18n="nav-vinedos">Viñedos</a>
-        <div class="nav-dropdown active">
-          <a href="#" data-i18n="nav-vinos">Vinos</a>
-          <div class="dropdown-menu">
-            <a href="familia-blanco.html">Familia Blanco</a>
-            <a href="mairena.html">Mairena</a>
-            <a href="just-please.html">Just Please</a>
-            <a href="pampa-del-sebo.html">Pampa del Sebo</a>
-          </div>
-        </div>
+        <a href="index.html#vinos" aria-current="location" data-i18n="nav-vinos">Vinos</a>
         <a href="turismo.html" data-i18n="nav-turismo">Turismo</a>
         <a href="contacto.html" data-i18n="nav-contacto">Contacto</a>
-        <div class="lang-switcher">
-          <button onclick="switchLanguage('es')" data-lang="es" title="Español">
-            <img src="https://flagcdn.com/w40/ar.png" alt="Español">
-          </button>
-          <button onclick="switchLanguage('en')" data-lang="en" title="English">
-            <img src="https://flagcdn.com/w40/gb.png" alt="English">
-          </button>
-          <button onclick="switchLanguage('pt')" data-lang="pt" title="Português">
-            <img src="https://flagcdn.com/w40/br.png" alt="Português">
-          </button>
-        </div>
-      </nav>
-      <button class="mobile-menu-btn">☰</button>
+    </nav>
+    <div class="lang-switcher">
+      <button data-lang="es" lang="es">Español</button>
+      <button data-lang="en" lang="en">English</button>
+      <button data-lang="pt" lang="pt">Português</button>
     </div>
-  </header>
+  </dialog>
 
   <!-- Page Hero -->
-  <section class="page-hero" style="background-image: url('images/wine-familia-blanco.jpg');">
+  <section class="page-hero label-hero line-1">
+    <img class="label-bottle" src="images/bottles/mairena-reserva-malbec.png" alt="">
     <div class="page-hero-content">
       <h1>Mairena</h1>
       <p data-i18n="mairena-hero-subtitle">Elegancia y carácter en cada copa</p>
@@ -80,16 +72,18 @@
           <div class="wine-product">
             <img src="images/bottles/mairena-reserva-malbec.png" alt="Mairena Reserva Malbec">
             <h4>Malbec</h4>
-            <a href="pdf/mairenamalb.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
+            <p class="wine-note" data-i18n="note-mairena-reserva-malbec">Un Malbec con cuerpo y estructura. Pasa doce meses en roble francés y al menos un año en botella.</p>
           </div>
           <div class="wine-product">
             <img src="images/bottles/mairena-reserva-bonarda.png" alt="Mairena Reserva Bonarda">
             <h4>Bonarda</h4>
+            <p class="wine-note" data-i18n="note-mairena-reserva-bonarda">Grosellas, cerezas y arándanos maduros acompañan sus taninos suaves. Va muy bien con pastas rellenas.</p>
             <a href="pdf/rvebon.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
           </div>
           <div class="wine-product">
             <img src="images/bottles/mairena-reserva-blend.png" alt="Mairena Reserva Blend">
             <h4>Blend</h4>
+            <p class="wine-note" data-i18n="note-mairena-reserva-blend">El Malbec aporta fruta roja madura y el Cabernet Franc, un toque de pimiento verde. La Bonarda redondea los taninos.</p>
             <a href="pdf/rvablend.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
           </div>
         </div>
@@ -105,21 +99,21 @@
         <p data-i18n="mairena-desafio-text">Vinos que son en sí mismos un desafío para el winemaker en su proceso de cosecha y elaboración. Vinos experimentales que representan desafíos enológicos.</p>
         <div class="wine-products">
           <div class="wine-product">
-            <img src="images/bottles/mairena-desafio-espumante.png" alt="Bonarda Espumante Rosado">
-            <h4>Bonarda Espumante Rosado</h4>
-            <p style="font-size: 12px; color: #666;" data-i18n="mairena-metodo">Método Champenoise</p>
-            <a href="pdf/desafiobon.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
-          </div>
-          <div class="wine-product">
-            <img src="images/bottles/mairena-desafio-tinto.png" alt="Tinto Natural">
-            <h4 data-i18n="mairena-tinto">Tinto Natural</h4>
-            <p style="font-size: 12px; color: #666;" data-i18n="mairena-cosecha">Cosecha temprana</p>
+            <img src="images/bottles/mairena-desafio-tinto.png" alt="Bonarda Rosé Desafío">
+            <h4>Bonarda Rosé Desafío</h4>
+            <p class="wine-note" data-i18n="note-mairena-desafio-espumante">La segunda fermentación ocurre en botella. Tras 28 meses sobre lías, los frutos rojos se combinan con notas de pan tostado.</p>
             <a href="pdf/desafioespum.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
           </div>
           <div class="wine-product">
-            <img src="images/bottles/mairena-desafio-sauvignon.png" alt="Sauvignon Blanc">
-            <h4>Sauvignon Blanc</h4>
-            <p style="font-size: 12px; color: #666;" data-i18n="mairena-crianza">Con crianza en roble</p>
+            <img src="images/bottles/mairena-desafio-espumante.png" alt="Bonarda Desafío">
+            <h4>Bonarda Desafío</h4>
+            <p class="wine-note" data-i18n="note-mairena-desafio-tinto">Una Bonarda de cosecha temprana, fresca y jugosa. La embotellamos sin filtrar y sin paso por madera.</p>
+            <a href="pdf/desafiobon.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
+          </div>
+          <div class="wine-product">
+            <img src="images/bottles/mairena-desafio-sauvignon.png" alt="Sauvignon Blanc Desafío">
+            <h4>Sauvignon Blanc Desafío</h4>
+            <p class="wine-note" data-i18n="note-mairena-desafio-sauvignon">Aromas cítricos y de fruta fresca, con un toque de manteca en boca. Pasa ocho meses en barricas francesas de 600 litros.</p>
             <a href="pdf/desafiosauv.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
           </div>
         </div>
@@ -135,33 +129,39 @@
         <p data-i18n="mairena-ocasion-text">Tintos y blancos accesibles para celebraciones y reuniones. Los tintos tienen 6 meses de crianza en roble francés; los blancos enfatizan frescura y equilibrio.</p>
         <div class="wine-products">
           <div class="wine-product">
-            <img src="images/bottles/mairena-ocasion-bonarda.png" alt="Bonarda">
+            <img src="images/bottles/mairena-ocasion-torrontes.png" alt="Bonarda">
             <h4>Bonarda</h4>
+            <p class="wine-note" data-i18n="note-mairena-ocasion-bonarda">De un viñedo de más de 40 años nace esta Bonarda de taninos suaves, con notas de frutos rojos, vainilla y chocolate.</p>
             <a href="pdf/mairenabon.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
           </div>
           <div class="wine-product">
-            <img src="images/bottles/mairena-ocasion-malbec.png" alt="Malbec">
+            <img src="images/bottles/mairena-ocasion-sauvignon.png" alt="Malbec">
             <h4>Malbec</h4>
+            <p class="wine-note" data-i18n="note-mairena-ocasion-malbec">Un Malbec de cosecha temprana de Finca Don Miguel. Se destacan la ciruela fresca, las violetas y un final largo.</p>
             <a href="pdf/mairenamalb.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
           </div>
           <div class="wine-product">
-            <img src="images/bottles/mairena-ocasion-cabernet.png" alt="Cabernet Sauvignon">
+            <img src="images/bottles/mairena-ocasion-malbec.png" alt="Cabernet Sauvignon">
             <h4>Cabernet Sauvignon</h4>
+            <p class="wine-note" data-i18n="note-mairena-ocasion-cabernet">Frambuesas, frutos negros y pimientos asados en nariz. En boca tiene taninos firmes y un final largo con notas ahumadas.</p>
             <a href="pdf/mairenacaver.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
           </div>
           <div class="wine-product">
-            <img src="images/bottles/mairena-ocasion-torrontes.png" alt="Torrontés">
+            <img src="images/bottles/mairena-ocasion-espumante.png" alt="Torrontés">
             <h4>Torrontés</h4>
+            <p class="wine-note" data-i18n="note-mairena-ocasion-torrontes">Un blanco muy aromático, elaborado sin madera. Su acidez natural le da frescura y un final persistente.</p>
             <a href="pdf/mairenatorr.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
           </div>
           <div class="wine-product">
-            <img src="images/bottles/mairena-ocasion-sauvignon.png" alt="Sauvignon Blanc">
+            <img src="images/bottles/mairena-ocasion-cabernet.png" alt="Sauvignon Blanc">
             <h4>Sauvignon Blanc</h4>
+            <p class="wine-note" data-i18n="note-mairena-ocasion-sauvignon">El pomelo y las frutas tropicales se combinan con un toque herbal de ruda. De cuerpo medio y final largo.</p>
             <a href="pdf/mairenasauv.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
           </div>
           <div class="wine-product">
-            <img src="images/bottles/mairena-ocasion-espumante.png" alt="Espumante Extra Brut">
+            <img src="images/bottles/mairena-ocasion-bonarda.png" alt="Espumante Extra Brut">
             <h4>Espumante Extra Brut</h4>
+            <p class="wine-note" data-i18n="note-mairena-ocasion-espumante">Un rosado de Chardonnay y Pinot Noir de Alto Agrelo. Sus burbujas nacen en una segunda fermentación en tanques de acero por el método Charmat.</p>
             <a href="pdf/mairenaespum.pdf" target="_blank" data-i18n="ficha-tecnica-pdf">Ficha Técnica (PDF)</a>
           </div>
         </div>
@@ -169,9 +169,20 @@
     </div>
   </section>
 
+  <a class="next-line" href="just-please.html">
+    <span data-i18n="next-line">Siguiente colección</span>
+    <strong>Just Please ↗</strong>
+  </a>
   <!-- Footer -->
   <footer>
     <div class="container">
+      <div class="footer-brand">
+        <a href="#inicio"><img src="images/logo.png" alt="Familia Blanco Wines"></a>
+        <a href="turismo.html#experiencias" class="footer-visit">
+          <span data-i18n="tourism-btn">Reservar visita</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
       <div class="footer-grid">
         <div class="footer-col">
           <h4 data-i18n="footer-ubicacion">Ubicación</h4>
@@ -202,6 +213,14 @@
         </div>
       </div>
       <div class="footer-bottom">
+        <nav class="footer-nav">
+          <a href="nosotros.html" data-i18n="nav-nosotros">Nosotros</a>
+          <a href="bodega.html" data-i18n="nav-bodega">Bodega</a>
+          <a href="vinedos.html" data-i18n="nav-vinedos">Viñedos</a>
+          <a href="index.html#vinos" data-i18n="nav-vinos">Vinos</a>
+          <a href="turismo.html" data-i18n="nav-turismo">Turismo</a>
+          <a href="contacto.html" data-i18n="nav-contacto">Contacto</a>
+        </nav>
         <p data-i18n="footer-copyright">&copy; 2027 Familia Blanco Wines. Todos los derechos reservados.</p>
       </div>
     </div>
@@ -213,24 +232,6 @@
   </a>
 
   <script src="js/translations.js"></script>
-  <script>
-    const mobileBtn = document.querySelector('.mobile-menu-btn');
-    const nav = document.querySelector('.nav-desktop');
-    mobileBtn.addEventListener('click', () => {
-      if (nav.style.display === 'flex') {
-        nav.style.display = 'none';
-      } else {
-        nav.style.display = 'flex';
-        nav.style.position = 'absolute';
-        nav.style.top = '100%';
-        nav.style.left = '0';
-        nav.style.right = '0';
-        nav.style.background = 'white';
-        nav.style.flexDirection = 'column';
-        nav.style.padding = '20px';
-        nav.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
-      }
-    });
-  </script>
+  <script src="js/site.js"></script>
 </body>
 </html>

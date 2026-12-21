@@ -16,42 +16,33 @@
 </head>
 <body>
   <!-- Header -->
-  <header>
-    <div class="header-content">
-      <a href="index.html" class="logo">
-        <img src="images/logo.png" alt="Familia Blanco Wines">
-      </a>
-      <nav class="nav-desktop">
-        <a href="index.html" data-i18n="nav-home">Home</a>
-        <a href="nosotros.html" class="active" data-i18n="nav-nosotros">Nosotros</a>
-        <a href="bodega.html" data-i18n="nav-bodega">Bodega</a>
-        <a href="vinedos.html" data-i18n="nav-vinedos">Viñedos</a>
-        <div class="nav-dropdown">
-          <a href="#" data-i18n="nav-vinos">Vinos</a>
-          <div class="dropdown-menu">
-            <a href="familia-blanco.html">Familia Blanco</a>
-            <a href="mairena.html">Mairena</a>
-            <a href="just-please.html">Just Please</a>
-            <a href="pampa-del-sebo.html">Pampa del Sebo</a>
-          </div>
-        </div>
-        <a href="turismo.html" data-i18n="nav-turismo">Turismo</a>
-        <a href="contacto.html" data-i18n="nav-contacto">Contacto</a>
-        <div class="lang-switcher">
-          <button onclick="switchLanguage('es')" data-lang="es" title="Español">
-            <img src="https://flagcdn.com/w40/ar.png" alt="Español">
-          </button>
-          <button onclick="switchLanguage('en')" data-lang="en" title="English">
-            <img src="https://flagcdn.com/w40/gb.png" alt="English">
-          </button>
-          <button onclick="switchLanguage('pt')" data-lang="pt" title="Português">
-            <img src="https://flagcdn.com/w40/br.png" alt="Português">
-          </button>
-        </div>
-      </nav>
-      <button class="mobile-menu-btn">☰</button>
+  <header id="inicio">
+    <button class="open-menu" aria-haspopup="dialog" aria-controls="menu"><span data-i18n="menu">Menú</span></button>
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Familia Blanco Wines"></a>
+    <a class="visit" href="turismo.html#experiencias" data-i18n="turismo-reservar">Reservar</a>
+    <div class="lang-switcher quick-lang">
+      <button data-lang="es" lang="es" aria-label="Español">ES</button>
+      <button data-lang="en" lang="en" aria-label="English">EN</button>
+      <button data-lang="pt" lang="pt" aria-label="Português">PT</button>
     </div>
   </header>
+  <dialog id="menu" aria-labelledby="menu-label">
+    <form method="dialog"><button autofocus id="menu-label" data-i18n="close-menu">Cerrar menú</button></form>
+    <nav>
+        <a href="index.html" data-i18n="nav-home">Home</a>
+        <a href="nosotros.html" aria-current="page" class="active" data-i18n="nav-nosotros">Nosotros</a>
+        <a href="bodega.html" data-i18n="nav-bodega">Bodega</a>
+        <a href="vinedos.html" data-i18n="nav-vinedos">Viñedos</a>
+        <a href="index.html#vinos" data-i18n="nav-vinos">Vinos</a>
+        <a href="turismo.html" data-i18n="nav-turismo">Turismo</a>
+        <a href="contacto.html" data-i18n="nav-contacto">Contacto</a>
+    </nav>
+    <div class="lang-switcher">
+      <button data-lang="es" lang="es">Español</button>
+      <button data-lang="en" lang="en">English</button>
+      <button data-lang="pt" lang="pt">Português</button>
+    </div>
+  </dialog>
 
   <!-- Page Hero -->
   <section class="page-hero" style="background-image: url('images/about-bodega.jpg'); background-position: center 90%;">
@@ -70,32 +61,30 @@
         </div>
         <div class="content-text">
           <h2 data-i18n="nosotros-historia-title">Nuestra Historia</h2>
+          <div class="timeline">
+          <time>1980–1989</time>
           <p data-i18n="nosotros-historia-text1">Con la tradición arraigada en tres generaciones de agricultores españoles y con la visión de aportar a una vitivinicultura innovadora, nosotros Mónica y Gabriel, iniciamos en los años 80 el maravilloso camino de la labor de la tierra.</p>
+          <time>2005</time>
           <p data-i18n="nosotros-historia-text2">En 2005, junto a nuestros cinco hijos - Ivana, Rocío, Lucía, Gabriel y Álvaro - establecimos Bodega Familia Blanco, dedicada a la producción meticulosa y al control de calidad en cada etapa del proceso.</p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Valores Section -->
-  <section class="section section-gray">
-    <div class="container">
-      <div class="section-title">
-        <h2 data-i18n="nosotros-valores-title">Nuestros Valores</h2>
-        <p data-i18n="nosotros-valores-subtitle">Los principios que guían nuestro trabajo día a día</p>
-      </div>
-      <div class="values-list">
-        <span data-i18n="value-tradicion">Tradición</span>
-        <span data-i18n="value-compromiso">Compromiso</span>
-        <span data-i18n="value-dedicacion">Dedicación</span>
-        <span data-i18n="value-trabajo">Trabajo en equipo</span>
-        <span data-i18n="value-trayectoria">Trayectoria</span>
-        <span data-i18n="value-honestidad">Honestidad</span>
-        <span data-i18n="value-transparencia">Transparencia</span>
-        <span data-i18n="value-responsabilidad">Responsabilidad</span>
-        <span data-i18n="value-etica">Ética</span>
-        <span data-i18n="value-medioambiente">Respeto por el medio ambiente</span>
-      </div>
+  <section class="family-values" aria-labelledby="values-title">
+    <div class="values-intro">
+      <h2 id="values-title" data-i18n="nosotros-valores-title">Nuestros Valores</h2>
+      <p data-i18n="nosotros-valores-subtitle">Los principios que guían nuestro trabajo día a día</p>
+    </div>
+    <div class="values-stories">
+      <h3 data-i18n="values-tierra">La tierra</h3>
+      <p data-i18n="values-tierra-text">Nuestra tradición empieza en el viñedo. Cuidar el suelo y el agua es nuestra manera de trabajar con respeto por el medio ambiente.</p>
+      <h3 data-i18n="values-familia">La familia</h3>
+      <p data-i18n="values-familia-text">Tres generaciones compartimos el trabajo de la bodega. Nuestra trayectoria se construye con dedicación, compromiso y trabajo en equipo.</p>
+      <h3 data-i18n="values-palabra">La palabra</h3>
+      <p data-i18n="values-palabra-text">Para nosotros, la ética se practica en lo cotidiano. Es hablar con honestidad y transparencia de cómo hacemos el vino y asumir la responsabilidad de cada decisión.</p>
     </div>
   </section>
 
@@ -118,22 +107,37 @@
       </div>
       <div class="team-grid">
         <div class="team-card">
-          <img src="images/team-gabriel.jpg" alt="Gabriel Blanco">
+          <div class="team-portrait" style="--x: 53%; --y: 28%; --zoom: 132%;">
+            <img src="images/team-gabriel.jpg" alt="Gabriel Blanco">
+          </div>
           <h4>Gabriel Blanco</h4>
           <p data-i18n="team-gabriel-role">Fundador, Director General de Fincas</p>
         </div>
         <div class="team-card">
-          <img src="images/team-monica.jpg" alt="Mónica Najurieta">
+          <div class="team-portrait" style="--x: 60.85%; --y: 40.93%;">
+            <img src="images/terroir.jpg" alt="Mónica Najurieta">
+          </div>
           <h4>Mónica Najurieta</h4>
           <p data-i18n="team-monica-role">Fundadora, Directora General de Bodega</p>
         </div>
         <div class="team-card">
-          <img src="images/team-rocio.jpg" alt="Rocío Blanco">
+          <div class="team-portrait" style="--x: 61%; --y: 20%; --zoom: 190%;">
+            <img src="images/team-rocio.jpg" alt="Rocío Blanco">
+          </div>
           <h4>Rocío Blanco</h4>
           <p data-i18n="team-rocio-role">Marketing y Finanzas</p>
         </div>
         <div class="team-card">
-          <img src="images/team-gabriel-l.jpg" alt="Gabriel L. Blanco">
+          <div class="team-portrait" style="--x: 39%; --y: 17.6%; --zoom: 134%;">
+            <img src="images/team-lucia.png" alt="Lucía Blanco">
+          </div>
+          <h4>Lucía Blanco</h4>
+          <p data-i18n="team-lucia-role">Coordinación, agenda y abastecimiento</p>
+        </div>
+        <div class="team-card">
+          <div class="team-portrait" style="--x: 42%; --y: 24%; --zoom: 155%;">
+            <img src="images/team-gabriel-l.jpg" alt="Gabriel L. Blanco">
+          </div>
           <h4>Gabriel L. Blanco</h4>
           <p data-i18n="team-gabriel-l-role">Producción y Comercio Internacional</p>
         </div>
@@ -144,6 +148,13 @@
   <!-- Footer -->
   <footer>
     <div class="container">
+      <div class="footer-brand">
+        <a href="#inicio"><img src="images/logo.png" alt="Familia Blanco Wines"></a>
+        <a href="turismo.html#experiencias" class="footer-visit">
+          <span data-i18n="tourism-btn">Reservar visita</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
       <div class="footer-grid">
         <div class="footer-col">
           <h4 data-i18n="footer-ubicacion">Ubicación</h4>
@@ -174,6 +185,14 @@
         </div>
       </div>
       <div class="footer-bottom">
+        <nav class="footer-nav">
+          <a href="nosotros.html" data-i18n="nav-nosotros">Nosotros</a>
+          <a href="bodega.html" data-i18n="nav-bodega">Bodega</a>
+          <a href="vinedos.html" data-i18n="nav-vinedos">Viñedos</a>
+          <a href="index.html#vinos" data-i18n="nav-vinos">Vinos</a>
+          <a href="turismo.html" data-i18n="nav-turismo">Turismo</a>
+          <a href="contacto.html" data-i18n="nav-contacto">Contacto</a>
+        </nav>
         <p data-i18n="footer-copyright">&copy; 2027 Familia Blanco Wines. Todos los derechos reservados.</p>
       </div>
     </div>
@@ -185,24 +204,6 @@
   </a>
 
   <script src="js/translations.js"></script>
-  <script>
-    const mobileBtn = document.querySelector('.mobile-menu-btn');
-    const nav = document.querySelector('.nav-desktop');
-    mobileBtn.addEventListener('click', () => {
-      if (nav.style.display === 'flex') {
-        nav.style.display = 'none';
-      } else {
-        nav.style.display = 'flex';
-        nav.style.position = 'absolute';
-        nav.style.top = '100%';
-        nav.style.left = '0';
-        nav.style.right = '0';
-        nav.style.background = 'white';
-        nav.style.flexDirection = 'column';
-        nav.style.padding = '20px';
-        nav.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
-      }
-    });
-  </script>
+  <script src="js/site.js"></script>
 </body>
 </html>
